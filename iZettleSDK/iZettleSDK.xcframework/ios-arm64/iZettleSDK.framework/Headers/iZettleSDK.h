@@ -7,12 +7,14 @@
 #import <iZettleSDK/IZSDKManualCardEntryPaymentInfo.h>
 #import <iZettleSDK/iZettleSDKPaymentInfo.h>
 #import <iZettleSDK/IZSDKPayPalQRCPaymentInfo.h>
+//#import <iZettleSDK/iZettleSDKPairingSession+objc.h>
 
 NS_ASSUME_NONNULL_BEGIN
 
 @class iZettleSDKPaymentInfo;
 @class IZSDKPayPalQRCPaymentInfo;
 @class IZSDKManualCardEntryPaymentInfo;
+@class iZettleSDKOfflinePayments;
 @protocol iZettleSDKAuthorizationProvider;
 @protocol ZettleUserAuthorizationDelegate;
 
@@ -70,6 +72,15 @@ NS_SWIFT_NAME(init(paypalReaderTippingSettingsEnabled:));
 - (nullable NSString *)cardPaymentPayPalPartnerAttributionId;
 
 @end
+
+#if __has_include(<iZettlePayments/iZettlePayments-Swift.h>)
+@interface iZettleSDK (OfflinePayments)
+
+/// An object to manage offline payments functionality.
+@property (strong, nonatomic, readonly) iZettleSDKOfflinePayments *offlinePayments API_AVAILABLE(ios(18.0));
+
+@end
+#endif
 
 @interface iZettleSDK (SharedOperations)
 /// Logout current account.
@@ -147,17 +158,6 @@ NS_SWIFT_NAME(refund(amount:ofPayment:withRefundReference:presentFrom:completion
 
 #if  __has_include(<iZettlePayments/iZettlePayments-Swift.h>)
 @interface iZettleSDK (Operations)
-
-/// Call from application:openURL:options: in the UIApplicationDelegate as part of the authorization flow.
-///
-/// > Important: Only used for targets supporting iOS 9 and 10, applications targeting newer iOS versions can omit this step.
-///
-/// - Parameters:
-///     - url: from openURL.
-///
-/// - Returns: `true` if the url is handled, `false` otherwise.
-- (BOOL)applicationDidOpenWithURL:(NSURL *)url NS_DEPRECATED_IOS(9_0, 11_0, "Not needed on newer iOS versions.")
-NS_SWIFT_NAME(applicationDidOpen(with:));
 
 /// Initializes SDK.
 ///
@@ -343,6 +343,5 @@ NS_SWIFT_NAME(refundManualCardEntry(amount:ofPayment:withRefundReference:present
 
 @end
 #endif
-
 
 NS_ASSUME_NONNULL_END

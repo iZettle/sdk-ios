@@ -4,113 +4,17 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (history).mom</key>
-		<data>
-		x102rzSP+ZWfYk8XXVVTqh7OaJA=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (new config).mom</key>
-		<data>
-		wUuoTahV91O6oHn8ygCOK8bDSP4=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (new product library).mom</key>
-		<data>
-		WvsnWqjaSYk6GyjBRLdAMyU6RY8=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 4.10 (cash register).mom</key>
-		<data>
-		rgb8WUcA56lhwNI73BVdmVCaL1o=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 4.11 (inventory).mom</key>
-		<data>
-		bnnmO5afhTzNHBtpV1seBFRgQWk=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.16.mom</key>
-		<data>
-		Fl/+PO8VWXhqfETkUv7msVw4XNU=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.19.mom</key>
-		<data>
-		x7UZkcoIwqBkECUgtSzLhB9yUC8=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.2.mom</key>
-		<data>
-		zXug8U11CEPnllkXrrOcZxG3a3w=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.20.mom</key>
-		<data>
-		QW3b50y6dQGUxAGn80vCzQo9MIY=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.21.mom</key>
-		<data>
-		SvJ+s0dLpNvnqyqWRplihzUIeyY=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.3 (Report).mom</key>
-		<data>
-		F19woReFL0LOqq/DlKq8o+MYChE=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.3.mom</key>
-		<data>
-		x4cHjmts4k44OsfDRYN9AOsPn2w=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.32.mom</key>
-		<data>
-		/VOJjuipx7EsXqi6FS36CntKKy4=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.4.mom</key>
-		<data>
-		oO68s19bMR79uu5Ik5IaJ+Z7NIs=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.41.mom</key>
-		<data>
-		3pP9xwf9WsGr2sjcmYAgJu2o724=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.42.mom</key>
-		<data>
-		CD5+ZVTeW7gtDW9M1KWIqx/plBk=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.7.mom</key>
-		<data>
-		c+kDq02kA43Q9WnEJOrHzMsJL3w=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.8.mom</key>
-		<data>
-		yumAW78I8pRdQMnAIzLTStOEs5Y=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account.mom</key>
-		<data>
-		IS9iP58u6yfM2e2j3SY4am3z6cg=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.mom</key>
-		<data>
-		gSRTPDy8fLeCpCuh+hY2YFI4nyE=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.omo</key>
-		<data>
-		sqvRJ9/KiOkuC9pEYGQzLSpHDJI=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.mom</key>
-		<data>
-		p6kjTpTdQaMxLlGCn4j3QTDuJCE=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/VersionInfo.plist</key>
-		<data>
-		/EYHXjPQBrXl1e8n3ZI2wN/UN0U=
-		</data>
 		<key>ios-arm64/iZettlePayments.framework/Assets.car</key>
 		<data>
-		b10LFMh9KD8Js3OR7O5W+D/WwEY=
+		p7+cPWUiMOvcLQAhJaoF1Vw9ohw=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/Headers/iZettlePayments-Swift.h</key>
 		<data>
-		1dYiMmcF+ouDRUnyoriKEZm3tpY=
+		VlFKd7VLGhh34u/BcCh6heIlCYs=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/Info.plist</key>
 		<data>
-		gLvu6jwu0q2ZPNDPAKvvZXg2/Tk=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/Issuers.plist</key>
-		<data>
-		iutCZbisHC89XBQnkt8SiJic4FY=
+		DWn7/5wzvKRaBoI+2v/yfx34VUw=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/Loader.json</key>
 		<data>
@@ -188,33 +92,13 @@
 		<data>
 		h1hjwqgh+QquokoynbMFg6lr3mQ=
 		</data>
-		<key>ios-arm64/iZettlePayments.framework/__README__.md</key>
-		<data>
-		kjYTo+OckC0mlVJI9GYrp74PHhA=
-		</data>
 		<key>ios-arm64/iZettlePayments.framework/acknowledgements.html</key>
 		<data>
-		rFmFmT3walUMNhP9QzCn0apBFZs=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/beep-alert.aif</key>
-		<data>
-		hAREfZK2DYidIHYJNLV+Gxy2vuk=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/beep-contactless.aif</key>
-		<data>
-		ugJGl7IV3Lcs2NakbtoY2EI7vpY=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/beep.aif</key>
-		<data>
-		xZ5wTdkiKj4zK3/dawBovVA3QSo=
+		0a+F+OA+kbhkmDQvRrvObtmgizI=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/empty_state_1.svg</key>
 		<data>
 		aaj/l+G+oTr6vdyz61FwzSSyuOg=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/fail.aif</key>
-		<data>
-		JEkgOsJwABtca8raw0OUyuv6hmY=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/firmware.bin</key>
 		<data>
@@ -222,7 +106,7 @@
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/iZettlePayments</key>
 		<data>
-		viM8abJYcUyE/jUQ6eoMpzk0KLA=
+		jabtajaWf0D8imAoThzTFmaIUpU=
 		</data>
 		<key>ios-arm64/iZettlePayments.framework/invoicing_send.svg</key>
 		<data>
@@ -244,70 +128,6 @@
 		<data>
 		kX/CNKxJ4i8tHR6yLT8wFN/605c=
 		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.da-DK.json</key>
-		<data>
-		uymiE5td7bqyNhyLPyawiGCNnz0=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.de-DE.json</key>
-		<data>
-		WAB2PaqgC9vAObWU0sXBoCd1SlA=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.en-GB.json</key>
-		<data>
-		KxzQV8Vu7gJifdae1AdvPn36+w4=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.en-US.json</key>
-		<data>
-		Vm+9s1xoJ/+bd6fPPqfSxc9qm4I=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-ES.json</key>
-		<data>
-		Kv8u2UrDfSxoVk4qP9a2iM6+br8=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-MX.json</key>
-		<data>
-		2OLkbX4LGGFVzC/1qmOO6fqqD0s=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-US.json</key>
-		<data>
-		8h/kF3RIJobuic2kyeGpduSjb0s=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.fi-FI.json</key>
-		<data>
-		UBt1A1n6GHU6lleOnN3iYU8sWA4=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.fr-FR.json</key>
-		<data>
-		hL52evGMKOzLSp2fpWe5UHiP3B4=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.it-IT.json</key>
-		<data>
-		J7GkJ6XfWbizWc4fxdTW21deiog=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.nb-NO.json</key>
-		<data>
-		Tjn2wDwBYGy7Sn/VQuGuwhGJSPc=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.nl-NL.json</key>
-		<data>
-		vAwsEAqCLV01KoG8ruZ67bkLM7M=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.pt-BR.json</key>
-		<data>
-		Ge6StQdYtMJyDC93OVHZGlSrO7c=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.sv-FI.json</key>
-		<data>
-		lAUiDIuZjoQhlpPjJfMsb3Im/Ac=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.sv-SE.json</key>
-		<data>
-		eX0/Zmqn9zvDwU0BYIldQQa+dcg=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/localized/locales.plist</key>
-		<data>
-		H9vWkx80ZUxwiW3NxW0HZtDduV0=
-		</data>
 		<key>ios-arm64/iZettlePayments.framework/money_hand.svg</key>
 		<data>
 		pjL4C8R1CfT2vC0jlhjBDBJ45/o=
@@ -316,129 +136,17 @@
 		<data>
 		KJlH4JxZtsH+wRKICoZ6CBTu0BQ=
 		</data>
-		<key>ios-arm64/iZettlePayments.framework/translation_verifications.json</key>
-		<data>
-		9N1zP1zBNANZXmQVw2Pelw070Is=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/translations.json</key>
-		<data>
-		ezNGNgeJEP0TpeiHLYmmdaVdgKs=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/ttp_payment_done.aif</key>
-		<data>
-		QU4MTf8W/FiVHN2hV2OQPYtNirw=
-		</data>
-		<key>ios-arm64/iZettlePayments.framework/ttp_payment_failed.aif</key>
-		<data>
-		7hEYHcyEeLHzX9fTfuk4C6kD4as=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (history).mom</key>
-		<data>
-		x102rzSP+ZWfYk8XXVVTqh7OaJA=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (new config).mom</key>
-		<data>
-		wUuoTahV91O6oHn8ygCOK8bDSP4=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (new product library).mom</key>
-		<data>
-		WvsnWqjaSYk6GyjBRLdAMyU6RY8=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 4.10 (cash register).mom</key>
-		<data>
-		rgb8WUcA56lhwNI73BVdmVCaL1o=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 4.11 (inventory).mom</key>
-		<data>
-		bnnmO5afhTzNHBtpV1seBFRgQWk=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.16.mom</key>
-		<data>
-		Fl/+PO8VWXhqfETkUv7msVw4XNU=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.19.mom</key>
-		<data>
-		x7UZkcoIwqBkECUgtSzLhB9yUC8=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.2.mom</key>
-		<data>
-		zXug8U11CEPnllkXrrOcZxG3a3w=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.20.mom</key>
-		<data>
-		QW3b50y6dQGUxAGn80vCzQo9MIY=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.21.mom</key>
-		<data>
-		SvJ+s0dLpNvnqyqWRplihzUIeyY=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.3 (Report).mom</key>
-		<data>
-		F19woReFL0LOqq/DlKq8o+MYChE=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.3.mom</key>
-		<data>
-		x4cHjmts4k44OsfDRYN9AOsPn2w=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.32.mom</key>
-		<data>
-		/VOJjuipx7EsXqi6FS36CntKKy4=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.4.mom</key>
-		<data>
-		oO68s19bMR79uu5Ik5IaJ+Z7NIs=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.41.mom</key>
-		<data>
-		3pP9xwf9WsGr2sjcmYAgJu2o724=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.42.mom</key>
-		<data>
-		CD5+ZVTeW7gtDW9M1KWIqx/plBk=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.7.mom</key>
-		<data>
-		c+kDq02kA43Q9WnEJOrHzMsJL3w=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.8.mom</key>
-		<data>
-		yumAW78I8pRdQMnAIzLTStOEs5Y=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account.mom</key>
-		<data>
-		IS9iP58u6yfM2e2j3SY4am3z6cg=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.mom</key>
-		<data>
-		gSRTPDy8fLeCpCuh+hY2YFI4nyE=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.omo</key>
-		<data>
-		sqvRJ9/KiOkuC9pEYGQzLSpHDJI=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.mom</key>
-		<data>
-		p6kjTpTdQaMxLlGCn4j3QTDuJCE=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/VersionInfo.plist</key>
-		<data>
-		/EYHXjPQBrXl1e8n3ZI2wN/UN0U=
-		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Assets.car</key>
 		<data>
-		b10LFMh9KD8Js3OR7O5W+D/WwEY=
+		p7+cPWUiMOvcLQAhJaoF1Vw9ohw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Headers/iZettlePayments-Swift.h</key>
 		<data>
-		1dYiMmcF+ouDRUnyoriKEZm3tpY=
+		VlFKd7VLGhh34u/BcCh6heIlCYs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Info.plist</key>
 		<data>
-		ej3ZhA5/slMLSPfUIg5abdk0/Gc=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Issuers.plist</key>
-		<data>
-		iutCZbisHC89XBQnkt8SiJic4FY=
+		XzNdX2/giN7XK5B6D9s9ftfQxUQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Loader.json</key>
 		<data>
@@ -518,35 +226,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/_CodeSignature/CodeResources</key>
 		<data>
-		QXXY2+JvuNuCPKJ0/T2qlZmx02c=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/__README__.md</key>
-		<data>
-		kjYTo+OckC0mlVJI9GYrp74PHhA=
+		+wbIt/6HmdFwmVCApibgH8YwQAg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/acknowledgements.html</key>
 		<data>
-		rFmFmT3walUMNhP9QzCn0apBFZs=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep-alert.aif</key>
-		<data>
-		hAREfZK2DYidIHYJNLV+Gxy2vuk=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep-contactless.aif</key>
-		<data>
-		ugJGl7IV3Lcs2NakbtoY2EI7vpY=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep.aif</key>
-		<data>
-		xZ5wTdkiKj4zK3/dawBovVA3QSo=
+		0a+F+OA+kbhkmDQvRrvObtmgizI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/empty_state_1.svg</key>
 		<data>
 		aaj/l+G+oTr6vdyz61FwzSSyuOg=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/fail.aif</key>
-		<data>
-		JEkgOsJwABtca8raw0OUyuv6hmY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/firmware.bin</key>
 		<data>
@@ -554,7 +242,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/iZettlePayments</key>
 		<data>
-		K1A2p4XQPSfpTpGZqfTvDVNTiCw=
+		pVB3x7ghof74lwHD8aPGJgck8jo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/invoicing_send.svg</key>
 		<data>
@@ -576,70 +264,6 @@
 		<data>
 		kX/CNKxJ4i8tHR6yLT8wFN/605c=
 		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.da-DK.json</key>
-		<data>
-		uymiE5td7bqyNhyLPyawiGCNnz0=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.de-DE.json</key>
-		<data>
-		WAB2PaqgC9vAObWU0sXBoCd1SlA=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.en-GB.json</key>
-		<data>
-		KxzQV8Vu7gJifdae1AdvPn36+w4=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.en-US.json</key>
-		<data>
-		Vm+9s1xoJ/+bd6fPPqfSxc9qm4I=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-ES.json</key>
-		<data>
-		Kv8u2UrDfSxoVk4qP9a2iM6+br8=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-MX.json</key>
-		<data>
-		2OLkbX4LGGFVzC/1qmOO6fqqD0s=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-US.json</key>
-		<data>
-		8h/kF3RIJobuic2kyeGpduSjb0s=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.fi-FI.json</key>
-		<data>
-		UBt1A1n6GHU6lleOnN3iYU8sWA4=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.fr-FR.json</key>
-		<data>
-		hL52evGMKOzLSp2fpWe5UHiP3B4=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.it-IT.json</key>
-		<data>
-		J7GkJ6XfWbizWc4fxdTW21deiog=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.nb-NO.json</key>
-		<data>
-		Tjn2wDwBYGy7Sn/VQuGuwhGJSPc=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.nl-NL.json</key>
-		<data>
-		vAwsEAqCLV01KoG8ruZ67bkLM7M=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.pt-BR.json</key>
-		<data>
-		Ge6StQdYtMJyDC93OVHZGlSrO7c=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.sv-FI.json</key>
-		<data>
-		lAUiDIuZjoQhlpPjJfMsb3Im/Ac=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.sv-SE.json</key>
-		<data>
-		eX0/Zmqn9zvDwU0BYIldQQa+dcg=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/locales.plist</key>
-		<data>
-		H9vWkx80ZUxwiW3NxW0HZtDduV0=
-		</data>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/money_hand.svg</key>
 		<data>
 		pjL4C8R1CfT2vC0jlhjBDBJ45/o=
@@ -647,213 +271,29 @@
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/tipping.svg</key>
 		<data>
 		KJlH4JxZtsH+wRKICoZ6CBTu0BQ=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/translation_verifications.json</key>
-		<data>
-		9N1zP1zBNANZXmQVw2Pelw070Is=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/translations.json</key>
-		<data>
-		ezNGNgeJEP0TpeiHLYmmdaVdgKs=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/ttp_payment_done.aif</key>
-		<data>
-		QU4MTf8W/FiVHN2hV2OQPYtNirw=
-		</data>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/ttp_payment_failed.aif</key>
-		<data>
-		7hEYHcyEeLHzX9fTfuk4C6kD4as=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (history).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MSWk4eCEuQvaeZntpCM2cGK1H77igC7cQs3qOmMZJ4c=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (new config).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			4uZsmedYQM43YQeoyHpEklUIYCTGlSrPx0Ro8TrTLmw=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account (new product library).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oMU5/0WVRUr1f52bvf6c1TCHttAzkQj9Ucw+JMaheY4=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 4.10 (cash register).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qAMYWwFmr4goWE8oY0u0MEwljSYpSblrrVo3iPkk1ZI=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 4.11 (inventory).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			lHAIUeXa7RK/WRhRIlBbs9YeQ4h3K6azomGrEBEAyoo=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.16.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wyB3BVPKeKOTzlxXUDl6g8LHs602m+QXWXlSmHovHzo=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.19.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EDv1du/OjRS4BmMFmFGpgKYqpXbW0oAGHV1cBXQ2iPg=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.2.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0qGZ45tjMhZrQ1cq8/N/ewgGxBNh5mK6hCuuTEPV9Xg=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.20.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			V4W7MZdQZgiqlcu2xOP9SjCgwvhyJvkpchYGb9ba8zg=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.21.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			rj9X/ENwK7S06v7331ZDb8scEvJwG0StRrzeQCqy0bE=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.3 (Report).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+LwDd4tM4P5x9GSHILri1lId/aH/W7INF0ylq+WVmxQ=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			PBrBLy3tdshb2oB+Fqj0B4tEZreyCS1VXCVFPW0QNAQ=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.32.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hLeIDFQ61D6xNVnJ5qrKLXDHj4hjUCiKqVfJigCXbPg=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.4.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			d+z1l2yimT2+e76BeeW558WR3MLw3hEG21kZ3mojP5o=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.41.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mtHPmGOPjePhxmJeM3wkklSXnNkFtp68dNYcv8+a2io=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.42.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NaNgCd04q+7RruSvQWGVQJVt5EVowjJk0Hr6cItNDgQ=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.7.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VZu6k/pUxinIOaOYEcsUtBCI3F9atwoMt+0ET7E/fmA=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account 5.8.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QX4jvliB/zfVQWTqFecqZU49ivf43PtmAjMWnhJ2xQs=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/Account.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KVfx/gqmlNGRB5amDIlWGw+0G89HtfMZRt7n/ifpyxs=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mdj7YMPPqrA3zmXculojukexfBCoicAQ0Uzpg98/7gM=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.omo</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SX3Sjk/8C0teDFAxomgjRFG9OLKKyQcmmrlXXNYbklo=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NDet59ynOd9dcI1h2pVGCfE3osW53g/a+vPRFa1hDqI=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Account.momd/VersionInfo.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UifPJ0BAFRQoyuHV8e9GRF7akzOZCfTmj6Hy2YUomIc=
-			</data>
-		</dict>
 		<key>ios-arm64/iZettlePayments.framework/Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lg3W00CrOuzoHfh0a+cMBV0pooPAOd8CjcDfDyw6n8E=
+			HrcikSduKU1wK6QipgF1a3XiucEmBIVRJMxt+HfzeJ8=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/Headers/iZettlePayments-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5Bi+97MVpFOeaTYB6TkMcoh+ta1IY0LjlRJ+KmdfXoU=
+			hOLdKXnGolgurjDK+50RtyPSUggtfe7ztJ6JOBZVJAk=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QpqcD3XAilStyB9OW6id7GJSIu5dYkdXAP/f9aDt4Pw=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/Issuers.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			X5EZ122AZZCMBnyBQlInKP/E/0kkgUVUhlvHbHWRnLQ=
+			rfKsX7IMxq9RjnYlbg2Bf8LYwsT6rbPBukAgPx3n2Rk=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/Loader.json</key>
@@ -989,39 +429,11 @@
 			0hwcuuC0rO1g7WTFKP1FvLoNwTHfhgcBXgwAxqa4q84=
 			</data>
 		</dict>
-		<key>ios-arm64/iZettlePayments.framework/__README__.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0avYWE599mSkGOR5zXvdbsWW9V346QDMa+7DAm1H7JI=
-			</data>
-		</dict>
 		<key>ios-arm64/iZettlePayments.framework/acknowledgements.html</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HRO7zN+iz93Y0EDKxmYulmwR9/lAuB6vVNwiYg7NbRQ=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/beep-alert.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VG3brgJLmLrS35Ywp8sAgmwRh++UPMi9sPhWixUBIxk=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/beep-contactless.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			sItlBlvLlMCOdqNrEMOFQ1GMo1bfXRoPBibWfQ4s/HY=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/beep.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			YUnZR8lewiKaSfJ0RD2TPkhVQk87Am/Lx5rjPyqJg/c=
+			BQaSVpS4VFX6tIVfPHqaAD7QOzNM3fRNPccoSjCNdWo=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/empty_state_1.svg</key>
@@ -1029,13 +441,6 @@
 			<key>hash2</key>
 			<data>
 			lpKQrwf5RZ9OH06XJyonfclkk8vmKqKi9yd5g0PE1AU=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/fail.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			HCJD0VKUDg3DmHZDgJNbS/CdzbqOLeBtCsEaeZijt0k=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/firmware.bin</key>
@@ -1049,7 +454,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mbAaYvpJtRkkG7TjkTsD50aV2qpL2Dzt2V53Ps72ie4=
+			Kn4D7hQmhWBbojKGNKqw8LptC8sfOzrElUMFWRVm3xw=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettlePayments.framework/invoicing_send.svg</key>
@@ -1087,118 +492,6 @@
 			bI/phTY5Al6avSZO+nNrg9IVtD+T4dms5KZk7Isq1Oo=
 			</data>
 		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.da-DK.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QVBC5eD5S3KqpelRN+5NhDeEpGuXkelQ9d/bfc6GhSM=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.de-DE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			7F9YML7+IespFUj8WO4eUR3Abya6mG2g5GEKv2bAnEI=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.en-GB.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UfV79UsJ5zi/cV3RT2QdLc3kAUPKZMve1f0whp1S4UY=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.en-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			fzChcD33UIdQ2C+32TQ8AYH52+5bXxKcJROcnn3uLsA=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-ES.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			yMhIKhW5741pFWxznyZjMVlvOHRtM0Tb+w6uVfLRePE=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-MX.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Kx9QUm+Irkpl7WGfqMQEbc6efNYHBM/pne2o+3IpGfM=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.es-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oc3RXYelZS+dMzV6gizF87fbvTVfBQpgBUFS5501RGA=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.fi-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			LkXEHU6qBvspdrRLtgCgBRt3tze5ftvIYmoPbolpn44=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.fr-FR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MBj4TQysWwFXIY+QtGQ8XDMT4HnBbRCNEjcyIHSqK4Q=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.it-IT.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J/NBcOmS2S9R8KOvtDgt3+hpidRDTwklE6bUIFIj5ic=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.nb-NO.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			dGdD4ovxulSnAb8HPdSoV7DkE4uDxjZjsji4l6S4NZA=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.nl-NL.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DF7sFN5/+HqXVnHOKh5OlED2IdTKMI92QQ/N8oUsKvg=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.pt-BR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J6lXLuxb4ILCKT6Y75TOlT3WKcF/sQ6FRn/pcADSlCU=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.sv-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Ka2ew8BVxXGRzhpDX1ioMPmxSKXQpMvy0UyrFZ0XcZI=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/i18n.sv-SE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vtuYqjTFHyEx56z58hIbZezUCyU7RGbYkRbrR9IA4EA=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/localized/locales.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			9QVzCO/2kENC7pKVXSKAmJDvS9lvgbRzDV10nnwSAv0=
-			</data>
-		</dict>
 		<key>ios-arm64/iZettlePayments.framework/money_hand.svg</key>
 		<dict>
 			<key>hash2</key>
@@ -1213,221 +506,25 @@
 			CP05ptw3KlEBluJCtWO2mROwdU5ZPc5CL5UINF55cls=
 			</data>
 		</dict>
-		<key>ios-arm64/iZettlePayments.framework/translation_verifications.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zWx9Rh2HS/tNPRCFLXd81Rpp7Lgv5BPzcyX/HYVl+5g=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/translations.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EUCqFCvsSDkwpluCphdvR3Mi/Ukt/1kf8QD8WOBR48I=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/ttp_payment_done.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0YDJpaf/1R36TZcOLgfEw0BYmICL4LtgQRWzm9gRYWM=
-			</data>
-		</dict>
-		<key>ios-arm64/iZettlePayments.framework/ttp_payment_failed.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			exSr1jRKnuboJbHqVuXEMO3GQ7a1Ifu2Zx9BL25P/Z8=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (history).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MSWk4eCEuQvaeZntpCM2cGK1H77igC7cQs3qOmMZJ4c=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (new config).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			4uZsmedYQM43YQeoyHpEklUIYCTGlSrPx0Ro8TrTLmw=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account (new product library).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oMU5/0WVRUr1f52bvf6c1TCHttAzkQj9Ucw+JMaheY4=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 4.10 (cash register).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qAMYWwFmr4goWE8oY0u0MEwljSYpSblrrVo3iPkk1ZI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 4.11 (inventory).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			lHAIUeXa7RK/WRhRIlBbs9YeQ4h3K6azomGrEBEAyoo=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.16.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wyB3BVPKeKOTzlxXUDl6g8LHs602m+QXWXlSmHovHzo=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.19.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EDv1du/OjRS4BmMFmFGpgKYqpXbW0oAGHV1cBXQ2iPg=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.2.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0qGZ45tjMhZrQ1cq8/N/ewgGxBNh5mK6hCuuTEPV9Xg=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.20.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			V4W7MZdQZgiqlcu2xOP9SjCgwvhyJvkpchYGb9ba8zg=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.21.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			rj9X/ENwK7S06v7331ZDb8scEvJwG0StRrzeQCqy0bE=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.3 (Report).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+LwDd4tM4P5x9GSHILri1lId/aH/W7INF0ylq+WVmxQ=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			PBrBLy3tdshb2oB+Fqj0B4tEZreyCS1VXCVFPW0QNAQ=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.32.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hLeIDFQ61D6xNVnJ5qrKLXDHj4hjUCiKqVfJigCXbPg=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.4.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			d+z1l2yimT2+e76BeeW558WR3MLw3hEG21kZ3mojP5o=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.41.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mtHPmGOPjePhxmJeM3wkklSXnNkFtp68dNYcv8+a2io=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.42.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NaNgCd04q+7RruSvQWGVQJVt5EVowjJk0Hr6cItNDgQ=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.7.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VZu6k/pUxinIOaOYEcsUtBCI3F9atwoMt+0ET7E/fmA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account 5.8.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QX4jvliB/zfVQWTqFecqZU49ivf43PtmAjMWnhJ2xQs=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/Account.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KVfx/gqmlNGRB5amDIlWGw+0G89HtfMZRt7n/ifpyxs=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mdj7YMPPqrA3zmXculojukexfBCoicAQ0Uzpg98/7gM=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.1.omo</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SX3Sjk/8C0teDFAxomgjRFG9OLKKyQcmmrlXXNYbklo=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/SDK Account 3.0.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NDet59ynOd9dcI1h2pVGCfE3osW53g/a+vPRFa1hDqI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Account.momd/VersionInfo.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UifPJ0BAFRQoyuHV8e9GRF7akzOZCfTmj6Hy2YUomIc=
-			</data>
-		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lg3W00CrOuzoHfh0a+cMBV0pooPAOd8CjcDfDyw6n8E=
+			HrcikSduKU1wK6QipgF1a3XiucEmBIVRJMxt+HfzeJ8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Headers/iZettlePayments-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5Bi+97MVpFOeaTYB6TkMcoh+ta1IY0LjlRJ+KmdfXoU=
+			hOLdKXnGolgurjDK+50RtyPSUggtfe7ztJ6JOBZVJAk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VuLiBm+laOFVgqR+sGQlBloOhpINidu3TD2psAWZ5P4=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Issuers.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			X5EZ122AZZCMBnyBQlInKP/E/0kkgUVUhlvHbHWRnLQ=
+			xhqh5xBtV0fSB0WzstI9Fd2C08CjajYc6KbUi8SWHgw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/Loader.json</key>
@@ -1567,42 +664,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			f0Twdja0YhRHbJ7wok3EwlnX+9EtqwTc1XuPjJwGIiY=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/__README__.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0avYWE599mSkGOR5zXvdbsWW9V346QDMa+7DAm1H7JI=
+			uKnYOPXJ0LkX1YHbxOl2GKohTllEyK3p8el2y+CN6zg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/acknowledgements.html</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HRO7zN+iz93Y0EDKxmYulmwR9/lAuB6vVNwiYg7NbRQ=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep-alert.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VG3brgJLmLrS35Ywp8sAgmwRh++UPMi9sPhWixUBIxk=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep-contactless.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			sItlBlvLlMCOdqNrEMOFQ1GMo1bfXRoPBibWfQ4s/HY=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/beep.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			YUnZR8lewiKaSfJ0RD2TPkhVQk87Am/Lx5rjPyqJg/c=
+			BQaSVpS4VFX6tIVfPHqaAD7QOzNM3fRNPccoSjCNdWo=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/empty_state_1.svg</key>
@@ -1610,13 +679,6 @@
 			<key>hash2</key>
 			<data>
 			lpKQrwf5RZ9OH06XJyonfclkk8vmKqKi9yd5g0PE1AU=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/fail.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			HCJD0VKUDg3DmHZDgJNbS/CdzbqOLeBtCsEaeZijt0k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/firmware.bin</key>
@@ -1630,7 +692,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gQbg5mfEPUBbZcTQkJ5lC3dYKqCdk2fZf5Ba+Gd8yPM=
+			trGRi+9bAK8WaXq1b8Llevy+IIrTJQOMlk+L4+gg/Nk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/invoicing_send.svg</key>
@@ -1668,118 +730,6 @@
 			bI/phTY5Al6avSZO+nNrg9IVtD+T4dms5KZk7Isq1Oo=
 			</data>
 		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.da-DK.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QVBC5eD5S3KqpelRN+5NhDeEpGuXkelQ9d/bfc6GhSM=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.de-DE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			7F9YML7+IespFUj8WO4eUR3Abya6mG2g5GEKv2bAnEI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.en-GB.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UfV79UsJ5zi/cV3RT2QdLc3kAUPKZMve1f0whp1S4UY=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.en-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			fzChcD33UIdQ2C+32TQ8AYH52+5bXxKcJROcnn3uLsA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-ES.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			yMhIKhW5741pFWxznyZjMVlvOHRtM0Tb+w6uVfLRePE=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-MX.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Kx9QUm+Irkpl7WGfqMQEbc6efNYHBM/pne2o+3IpGfM=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.es-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oc3RXYelZS+dMzV6gizF87fbvTVfBQpgBUFS5501RGA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.fi-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			LkXEHU6qBvspdrRLtgCgBRt3tze5ftvIYmoPbolpn44=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.fr-FR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MBj4TQysWwFXIY+QtGQ8XDMT4HnBbRCNEjcyIHSqK4Q=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.it-IT.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J/NBcOmS2S9R8KOvtDgt3+hpidRDTwklE6bUIFIj5ic=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.nb-NO.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			dGdD4ovxulSnAb8HPdSoV7DkE4uDxjZjsji4l6S4NZA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.nl-NL.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DF7sFN5/+HqXVnHOKh5OlED2IdTKMI92QQ/N8oUsKvg=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.pt-BR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J6lXLuxb4ILCKT6Y75TOlT3WKcF/sQ6FRn/pcADSlCU=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.sv-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Ka2ew8BVxXGRzhpDX1ioMPmxSKXQpMvy0UyrFZ0XcZI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/i18n.sv-SE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vtuYqjTFHyEx56z58hIbZezUCyU7RGbYkRbrR9IA4EA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/localized/locales.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			9QVzCO/2kENC7pKVXSKAmJDvS9lvgbRzDV10nnwSAv0=
-			</data>
-		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/money_hand.svg</key>
 		<dict>
 			<key>hash2</key>
@@ -1792,34 +742,6 @@
 			<key>hash2</key>
 			<data>
 			CP05ptw3KlEBluJCtWO2mROwdU5ZPc5CL5UINF55cls=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/translation_verifications.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zWx9Rh2HS/tNPRCFLXd81Rpp7Lgv5BPzcyX/HYVl+5g=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/translations.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EUCqFCvsSDkwpluCphdvR3Mi/Ukt/1kf8QD8WOBR48I=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/ttp_payment_done.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0YDJpaf/1R36TZcOLgfEw0BYmICL4LtgQRWzm9gRYWM=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/iZettlePayments.framework/ttp_payment_failed.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			exSr1jRKnuboJbHqVuXEMO3GQ7a1Ifu2Zx9BL25P/Z8=
 			</data>
 		</dict>
 	</dict>

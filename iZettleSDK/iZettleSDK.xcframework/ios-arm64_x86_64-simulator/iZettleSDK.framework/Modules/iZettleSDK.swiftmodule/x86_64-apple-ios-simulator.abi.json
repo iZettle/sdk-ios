@@ -9,6 +9,301 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "iZettlePayments",
+        "printedName": "iZettlePayments",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ProcessingStrategy",
+        "printedName": "ProcessingStrategy",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "onlineOnly",
+            "printedName": "onlineOnly",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.ProcessingStrategy.Type) -> iZettleSDK.ProcessingStrategy",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProcessingStrategy",
+                    "printedName": "iZettleSDK.ProcessingStrategy",
+                    "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.ProcessingStrategy.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProcessingStrategy",
+                        "printedName": "iZettleSDK.ProcessingStrategy",
+                        "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy@iZettleSDKProcessingStrategyOnlineOnly",
+            "mangledName": "$s10iZettleSDK18ProcessingStrategyO10onlineOnlyyA2CmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "offlineOnly",
+            "printedName": "offlineOnly",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.ProcessingStrategy.Type) -> iZettleSDK.ProcessingStrategy",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProcessingStrategy",
+                    "printedName": "iZettleSDK.ProcessingStrategy",
+                    "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.ProcessingStrategy.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProcessingStrategy",
+                        "printedName": "iZettleSDK.ProcessingStrategy",
+                        "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy@iZettleSDKProcessingStrategyOfflineOnly",
+            "mangledName": "$s10iZettleSDK18ProcessingStrategyO11offlineOnlyyA2CmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "onlinePreferred",
+            "printedName": "onlinePreferred",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.ProcessingStrategy.Type) -> iZettleSDK.ProcessingStrategy",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProcessingStrategy",
+                    "printedName": "iZettleSDK.ProcessingStrategy",
+                    "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.ProcessingStrategy.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProcessingStrategy",
+                        "printedName": "iZettleSDK.ProcessingStrategy",
+                        "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy@iZettleSDKProcessingStrategyOnlinePreferred",
+            "mangledName": "$s10iZettleSDK18ProcessingStrategyO15onlinePreferredyA2CmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "iZettleSDK.ProcessingStrategy?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProcessingStrategy",
+                    "printedName": "iZettleSDK.ProcessingStrategy",
+                    "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10iZettleSDK18ProcessingStrategyO8rawValueACSgSi_tcfc",
+            "mangledName": "$s10iZettleSDK18ProcessingStrategyO8rawValueACSgSi_tcfc",
+            "moduleName": "iZettleSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK18ProcessingStrategyO8rawValueSivp",
+            "mangledName": "$s10iZettleSDK18ProcessingStrategyO8rawValueSivp",
+            "moduleName": "iZettleSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK18ProcessingStrategyO8rawValueSivg",
+                "mangledName": "$s10iZettleSDK18ProcessingStrategyO8rawValueSivg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy",
+        "mangledName": "$s10iZettleSDK18ProcessingStrategyO",
+        "moduleName": "iZettleSDK",
+        "objc_name": "iZettleSDKProcessingStrategy",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "iZettleSDK"
       },
       {
@@ -149,6 +444,13 @@
       },
       {
         "kind": "Import",
+        "name": "iZettlePayments",
+        "printedName": "iZettlePayments",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -156,6 +458,13 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "iZettlePayments",
+        "printedName": "iZettlePayments",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK"
       },
       {
         "kind": "TypeDecl",
@@ -985,6 +1294,319 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKOfflinePaymentProcessingResult",
+        "printedName": "iZettleSDKOfflinePaymentProcessingResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "approved",
+            "printedName": "approved",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(py)approved",
+            "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC8approvedSbvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(im)approved",
+                "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC8approvedSbvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localTransactionId",
+            "printedName": "localTransactionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(py)localTransactionId",
+            "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC18localTransactionId10Foundation4UUIDVvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(im)localTransactionId",
+                "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC18localTransactionId10Foundation4UUIDVvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "paymentInfo",
+            "printedName": "paymentInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKPaymentInfo",
+                "printedName": "iZettleSDK.iZettleSDKPaymentInfo",
+                "usr": "c:objc(cs)iZettleSDKPaymentInfo"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(py)paymentInfo",
+            "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC11paymentInfoSo01ia10SDKPaymentH0Cvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKPaymentInfo",
+                    "printedName": "iZettleSDK.iZettleSDKPaymentInfo",
+                    "usr": "c:objc(cs)iZettleSDKPaymentInfo"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(im)paymentInfo",
+                "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC11paymentInfoSo01ia10SDKPaymentH0Cvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(approved:paymentInfo:localTransactionId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentProcessingResult",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKPaymentInfo",
+                "printedName": "iZettleSDK.iZettleSDKPaymentInfo",
+                "usr": "c:objc(cs)iZettleSDKPaymentInfo"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(im)initWithApproved:paymentInfo:localTransactionId:",
+            "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC8approved11paymentInfo18localTransactionIdACSb_So01ia10SDKPaymentI0C10Foundation4UUIDVtcfc",
+            "moduleName": "iZettleSDK",
+            "objc_name": "initWithApproved:paymentInfo:localTransactionId:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentProcessingResult",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult(im)init",
+            "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultCACycfc",
+            "moduleName": "iZettleSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult",
+        "mangledName": "$s10iZettleSDK01iA33SDKOfflinePaymentProcessingResultC",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "Import",
         "name": "iZettlePayments",
         "printedName": "iZettlePayments",
@@ -1672,6 +2294,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "CustomNSError",
             "printedName": "CustomNSError",
             "usr": "s:10Foundation13CustomNSErrorP",
@@ -2007,14 +2636,27 @@
             "printedName": "CustomDebugStringConvertible",
             "usr": "s:s28CustomDebugStringConvertibleP",
             "mangledName": "$ss28CustomDebugStringConvertibleP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "OAuthDefaultImplementation",
-            "printedName": "OAuthDefaultImplementation",
-            "usr": "s:15iZettlePayments26OAuthDefaultImplementationP",
-            "mangledName": "$s15iZettlePayments26OAuthDefaultImplementationP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -2047,8 +2689,8 @@
               {
                 "kind": "TypeNominal",
                 "name": "AuthorizationProvider",
-                "printedName": "iZettlePayments.AuthorizationProvider",
-                "usr": "c:@M@iZettlePayments@objc(cs)IZAuthorizationProvider"
+                "printedName": "ZettleCore.AuthorizationProvider",
+                "usr": "c:@M@ZettleCore@objc(cs)IZAuthorizationProvider"
               },
               {
                 "kind": "TypeNominal",
@@ -2059,12 +2701,12 @@
               {
                 "kind": "TypeNominal",
                 "name": "Array",
-                "printedName": "[iZettlePayments.IZOAuthTokenScope]",
+                "printedName": "[ZettleCore.IZOAuthTokenScope]",
                 "children": [
                   {
                     "kind": "TypeNominal",
                     "name": "IZOAuthTokenScope",
-                    "printedName": "iZettlePayments.IZOAuthTokenScope",
+                    "printedName": "ZettleCore.IZOAuthTokenScope",
                     "usr": "c:objc(cs)IZOAuthTokenScope"
                   }
                 ],
@@ -2073,7 +2715,7 @@
             ],
             "declKind": "Func",
             "usr": "c:@M@iZettleSDK@objc(cs)IZAuthorizationProviderBridge(cm)bridgePublicProvider:requiredScopes:",
-            "mangledName": "$s10iZettleSDK27AuthorizationProviderBridgeC6bridge06publicD014requiredScopes01iA8Payments0cD0CAA01ia16SDKAuthorizationD0_p_SaySo17IZOAuthTokenScopeCGtFZ",
+            "mangledName": "$s10iZettleSDK27AuthorizationProviderBridgeC6bridge06publicD014requiredScopes0A4Core0cD0CAA01ia16SDKAuthorizationD0_p_SaySo17IZOAuthTokenScopeCGtFZ",
             "moduleName": "iZettleSDK",
             "static": true,
             "objc_name": "bridgePublicProvider:requiredScopes:",
@@ -2191,6 +2833,629 @@
             "printedName": "CustomDebugStringConvertible",
             "usr": "s:s28CustomDebugStringConvertibleP",
             "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "iZettlePayments",
+        "printedName": "iZettlePayments",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKPaymentInfoProtocol",
+        "printedName": "iZettleSDKPaymentInfoProtocol",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NSDecimalNumber",
+                "printedName": "Foundation.NSDecimalNumber",
+                "usr": "c:objc(cs)NSDecimalNumber"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)amount",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP6amountSo15NSDecimalNumberCvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)amount",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP6amountSo15NSDecimalNumberCvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gratuityAmount",
+            "printedName": "gratuityAmount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)gratuityAmount",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP14gratuityAmountSo15NSDecimalNumberCSgvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSDecimalNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSDecimalNumber",
+                        "printedName": "Foundation.NSDecimalNumber",
+                        "usr": "c:objc(cs)NSDecimalNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)gratuityAmount",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP14gratuityAmountSo15NSDecimalNumberCSgvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "referenceNumber",
+            "printedName": "referenceNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)referenceNumber",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP15referenceNumberSSvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)referenceNumber",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP15referenceNumberSSvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "entryMode",
+            "printedName": "entryMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)entryMode",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP9entryModeSSvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)entryMode",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP9entryModeSSvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "obfuscatedPan",
+            "printedName": "obfuscatedPan",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)obfuscatedPan",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP13obfuscatedPanSSvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)obfuscatedPan",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP13obfuscatedPanSSvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cardBrand",
+            "printedName": "cardBrand",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)cardBrand",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP9cardBrandSSvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)cardBrand",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP9cardBrandSSvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "aid",
+            "printedName": "aid",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)AID",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3aidSSSgvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "objc_name": "AID",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)AID",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3aidSSSgvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tsi",
+            "printedName": "tsi",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)TSI",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3tsiSSSgvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "objc_name": "TSI",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)TSI",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3tsiSSSgvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tvr",
+            "printedName": "tvr",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)TVR",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3tvrSSSgvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "objc_name": "TVR",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)TVR",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP3tvrSSSgvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "applicationName",
+            "printedName": "applicationName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(py)applicationName",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP15applicationNameSSSgvp",
+            "moduleName": "iZettleSDK",
+            "protocolReq": true,
+            "declAttributes": [
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol(im)applicationName",
+                "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP15applicationNameSSSgvg",
+                "moduleName": "iZettleSDK",
+                "genericSig": "<τ_0_0 where τ_0_0 : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "sugared_genericSig": "<Self where Self : iZettleSDK.iZettleSDKPaymentInfoProtocol>",
+                "protocolReq": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol",
+        "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP",
+        "moduleName": "iZettleSDK",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
           }
         ]
       },
@@ -2855,6 +4120,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
             "name": "CustomNSError",
             "printedName": "CustomNSError",
             "usr": "s:10Foundation13CustomNSErrorP",
@@ -3067,235 +4339,47 @@
         ]
       },
       {
-        "kind": "Import",
-        "name": "iZettlePayments",
-        "printedName": "iZettlePayments",
-        "declKind": "Import",
-        "moduleName": "iZettleSDK"
-      },
-      {
         "kind": "TypeDecl",
-        "name": "IZSDKTippingStyle",
-        "printedName": "IZSDKTippingStyle",
+        "name": "iZettleSDKOfflinePaymentInfo",
+        "printedName": "iZettleSDKOfflinePaymentInfo",
         "children": [
           {
             "kind": "Var",
-            "name": "none",
-            "printedName": "none",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.IZSDKTippingStyle.Type) -> iZettleSDK.IZSDKTippingStyle",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "IZSDKTippingStyle",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle",
-                    "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "IZSDKTippingStyle",
-                        "printedName": "iZettleSDK.IZSDKTippingStyle",
-                        "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle@IZSDKTippingStyleNone",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO4noneyA2CmF",
-            "moduleName": "iZettleSDK",
-            "declAttributes": [
-              "RawDocComment",
-              "ObjC"
-            ],
-            "fixedbinaryorder": 0
-          },
-          {
-            "kind": "Var",
-            "name": "marketDefault",
-            "printedName": "marketDefault",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.IZSDKTippingStyle.Type) -> iZettleSDK.IZSDKTippingStyle",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "IZSDKTippingStyle",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle",
-                    "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "IZSDKTippingStyle",
-                        "printedName": "iZettleSDK.IZSDKTippingStyle",
-                        "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle@IZSDKTippingStyleMarketDefault",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO13marketDefaultyA2CmF",
-            "moduleName": "iZettleSDK",
-            "declAttributes": [
-              "RawDocComment",
-              "ObjC"
-            ],
-            "fixedbinaryorder": 1
-          },
-          {
-            "kind": "Var",
-            "name": "amount",
-            "printedName": "amount",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.IZSDKTippingStyle.Type) -> iZettleSDK.IZSDKTippingStyle",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "IZSDKTippingStyle",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle",
-                    "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "IZSDKTippingStyle",
-                        "printedName": "iZettleSDK.IZSDKTippingStyle",
-                        "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle@IZSDKTippingStyleAmount",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO6amountyA2CmF",
-            "moduleName": "iZettleSDK",
-            "declAttributes": [
-              "RawDocComment",
-              "ObjC"
-            ],
-            "fixedbinaryorder": 2
-          },
-          {
-            "kind": "Var",
-            "name": "percentage",
-            "printedName": "percentage",
-            "children": [
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.IZSDKTippingStyle.Type) -> iZettleSDK.IZSDKTippingStyle",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "IZSDKTippingStyle",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle",
-                    "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Metatype",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle.Type",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "IZSDKTippingStyle",
-                        "printedName": "iZettleSDK.IZSDKTippingStyle",
-                        "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-                      }
-                    ]
-                  }
-                ]
-              }
-            ],
-            "declKind": "EnumElement",
-            "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle@IZSDKTippingStylePercentage",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO10percentageyA2CmF",
-            "moduleName": "iZettleSDK",
-            "declAttributes": [
-              "RawDocComment",
-              "ObjC"
-            ],
-            "fixedbinaryorder": 3
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(rawValue:)",
+            "name": "dictionary",
+            "printedName": "dictionary",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "iZettleSDK.IZSDKTippingStyle?",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "IZSDKTippingStyle",
-                    "printedName": "iZettleSDK.IZSDKTippingStyle",
-                    "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
                   }
                 ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "UInt",
-                "printedName": "Swift.UInt",
-                "usr": "s:Su"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:10iZettleSDK17IZSDKTippingStyleO8rawValueACSgSu_tcfc",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO8rawValueACSgSu_tcfc",
-            "moduleName": "iZettleSDK",
-            "implicit": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "rawValue",
-            "printedName": "rawValue",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "UInt",
-                "printedName": "Swift.UInt",
-                "usr": "s:Su"
+                "usr": "s:SD"
               }
             ],
             "declKind": "Var",
-            "usr": "s:10iZettleSDK17IZSDKTippingStyleO8rawValueSuvp",
-            "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO8rawValueSuvp",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)dictionary",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC10dictionarySDySSypGvp",
             "moduleName": "iZettleSDK",
-            "implicit": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -3304,34 +4388,693 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "UInt",
-                    "printedName": "Swift.UInt",
-                    "usr": "s:Su"
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:10iZettleSDK17IZSDKTippingStyleO8rawValueSuvg",
-                "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO8rawValueSuvg",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)dictionary",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC10dictionarySDySSypGvg",
                 "moduleName": "iZettleSDK",
                 "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NSDecimalNumber",
+                "printedName": "Foundation.NSDecimalNumber",
+                "usr": "c:objc(cs)NSDecimalNumber"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)amount",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC6amountSo15NSDecimalNumberCvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "amount",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)amount",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC6amountSo15NSDecimalNumberCvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "amount",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gratuityAmount",
+            "printedName": "gratuityAmount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)gratuityAmount",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC14gratuityAmountSo15NSDecimalNumberCSgvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "gratuityAmount",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSDecimalNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSDecimalNumber",
+                        "printedName": "Foundation.NSDecimalNumber",
+                        "usr": "c:objc(cs)NSDecimalNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)gratuityAmount",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC14gratuityAmountSo15NSDecimalNumberCSgvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "gratuityAmount",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "referenceNumber",
+            "printedName": "referenceNumber",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)referenceNumber",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC15referenceNumberSSvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "referenceNumber",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)referenceNumber",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC15referenceNumberSSvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "referenceNumber",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "entryMode",
+            "printedName": "entryMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)entryMode",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC9entryModeSSvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "entryMode",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)entryMode",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC9entryModeSSvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "entryMode",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "obfuscatedPan",
+            "printedName": "obfuscatedPan",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)obfuscatedPan",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC13obfuscatedPanSSvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "obfuscatedPan",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)obfuscatedPan",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC13obfuscatedPanSSvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "obfuscatedPan",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cardBrand",
+            "printedName": "cardBrand",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)cardBrand",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC9cardBrandSSvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "cardBrand",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)cardBrand",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC9cardBrandSSvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "cardBrand",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "aid",
+            "printedName": "aid",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)AID",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3aidSSSgvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "AID",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)AID",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3aidSSSgvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "AID",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tsi",
+            "printedName": "tsi",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)TSI",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3tsiSSSgvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "TSI",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)TSI",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3tsiSSSgvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "TSI",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tvr",
+            "printedName": "tvr",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)TVR",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3tvrSSSgvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "TVR",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)TVR",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC3tvrSSSgvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "TVR",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "applicationName",
+            "printedName": "applicationName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)applicationName",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC15applicationNameSSSgvp",
+            "moduleName": "iZettleSDK",
+            "objc_name": "applicationName",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)applicationName",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC15applicationNameSSSgvg",
+                "moduleName": "iZettleSDK",
+                "objc_name": "applicationName",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "localTransactionId",
+            "printedName": "localTransactionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(py)localTransactionId",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC18localTransactionId10Foundation4UUIDVvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)localTransactionId",
+                "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC18localTransactionId10Foundation4UUIDVvg",
+                "moduleName": "iZettleSDK",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentInfo",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentInfo",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo(im)init",
+            "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoCACycfc",
+            "moduleName": "iZettleSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
           }
         ],
-        "declKind": "Enum",
-        "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle",
-        "mangledName": "$s10iZettleSDK17IZSDKTippingStyleO",
+        "declKind": "Class",
+        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentInfo",
+        "mangledName": "$s10iZettleSDK01iA21SDKOfflinePaymentInfoC",
         "moduleName": "iZettleSDK",
-        "deprecated": true,
         "declAttributes": [
+          "Final",
           "AccessControl",
-          "ObjC",
-          "Available",
-          "RawDocComment"
+          "ObjCMembers",
+          "ObjC"
         ],
-        "enumRawTypeName": "UInt",
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "iZettleSDKPaymentInfoProtocol",
+            "printedName": "iZettleSDKPaymentInfoProtocol",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP"
+          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -3362,27 +5105,57 @@
           },
           {
             "kind": "Conformance",
-            "name": "RawRepresentable",
-            "printedName": "RawRepresentable",
-            "children": [
-              {
-                "kind": "TypeWitness",
-                "name": "RawValue",
-                "printedName": "RawValue",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UInt",
-                    "printedName": "Swift.UInt",
-                    "usr": "s:Su"
-                  }
-                ]
-              }
-            ],
-            "usr": "s:SY",
-            "mangledName": "$sSY"
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "iZettlePayments",
+        "printedName": "iZettlePayments",
+        "declKind": "Import",
+        "moduleName": "iZettleSDK"
       },
       {
         "kind": "TypeDecl",
@@ -5107,6 +6880,1318 @@
         "moduleName": "iZettleSDK"
       },
       {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKOfflinePaymentLimits",
+        "printedName": "iZettleSDKOfflinePaymentLimits",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "maximumAmount",
+            "printedName": "maximumAmount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(py)maximumAmount",
+            "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC13maximumAmountSo15NSDecimalNumberCSgvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSDecimalNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSDecimalNumber",
+                        "printedName": "Foundation.NSDecimalNumber",
+                        "usr": "c:objc(cs)NSDecimalNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(im)maximumAmount",
+                "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC13maximumAmountSo15NSDecimalNumberCSgvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "totalAmountLimit",
+            "printedName": "totalAmountLimit",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(py)totalAmountLimit",
+            "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC16totalAmountLimitSo15NSDecimalNumberCSgvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSDecimalNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSDecimalNumber",
+                        "printedName": "Foundation.NSDecimalNumber",
+                        "usr": "c:objc(cs)NSDecimalNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(im)totalAmountLimit",
+                "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC16totalAmountLimitSo15NSDecimalNumberCSgvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(maximumAmount:totalAmountLimit:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentLimits",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(im)initWithMaximumAmount:totalAmountLimit:",
+            "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC13maximumAmount05totalG5LimitACSo15NSDecimalNumberCSg_AHtcfc",
+            "moduleName": "iZettleSDK",
+            "objc_name": "initWithMaximumAmount:totalAmountLimit:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentLimits",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits(im)init",
+            "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsCACycfc",
+            "moduleName": "iZettleSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits",
+        "mangledName": "$s10iZettleSDK01iA23SDKOfflinePaymentLimitsC",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKOfflinePayments",
+        "printedName": "iZettleSDKOfflinePayments",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "totalStoredAmount",
+            "printedName": "totalStoredAmount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NSDecimalNumber",
+                "printedName": "Foundation.NSDecimalNumber",
+                "usr": "c:objc(cs)NSDecimalNumber"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(py)totalStoredAmount",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC17totalStoredAmountSo15NSDecimalNumberCvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)totalStoredAmount",
+                "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC17totalStoredAmountSo15NSDecimalNumberCvg",
+                "moduleName": "iZettleSDK",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "offlineEvents",
+            "printedName": "offlineEvents()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncStream",
+                "printedName": "_Concurrency.AsyncStream<iZettleSDK.iZettleSDKOfflinePaymentEvent>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKOfflinePaymentEvent",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                    "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                  }
+                ],
+                "usr": "s:ScS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10iZettleSDK01iA18SDKOfflinePaymentsC13offlineEventsScSyAA01iaC12PaymentEventOGyF",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC13offlineEventsScSyAA01iaC12PaymentEventOGyF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "uniqueOfflineEvents",
+            "printedName": "uniqueOfflineEvents()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AsyncStream",
+                "printedName": "_Concurrency.AsyncStream<[iZettleSDK.iZettleSDKOfflinePaymentEvent]>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[iZettleSDK.iZettleSDKOfflinePaymentEvent]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:ScS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10iZettleSDK01iA18SDKOfflinePaymentsC19uniqueOfflineEventsScSySayAA01iaC12PaymentEventOGGyF",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC19uniqueOfflineEventsScSySayAA01iaC12PaymentEventOGGyF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLimits",
+            "printedName": "setLimits(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKOfflinePaymentLimits",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits",
+                    "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)setLimits:error:",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC9setLimitsyyAA01iac7PaymentF0CSgKF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "limits",
+            "printedName": "limits()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKOfflinePaymentLimits",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentLimits",
+                    "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentLimits"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)limits",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC6limitsAA01iaC13PaymentLimitsCSgyF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "verifyOfflinePaymentSupport",
+            "printedName": "verifyOfflinePaymentSupport()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)verifyOfflinePaymentSupportAndReturnError:",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC27verifyOfflinePaymentSupportyyKF",
+            "moduleName": "iZettleSDK",
+            "objc_name": "verifyOfflinePaymentSupportAndReturnError:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "verifyOfflinePaymentReadiness",
+            "printedName": "verifyOfflinePaymentReadiness(amount:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSDecimalNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSDecimalNumber",
+                    "printedName": "Foundation.NSDecimalNumber",
+                    "usr": "c:objc(cs)NSDecimalNumber"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)verifyOfflinePaymentReadinessWithAmount:error:",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC29verifyOfflinePaymentReadiness6amountySo15NSDecimalNumberCSg_tKF",
+            "moduleName": "iZettleSDK",
+            "objc_name": "verifyOfflinePaymentReadinessWithAmount:error:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePayments",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePayments",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments(im)init",
+            "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsCACycfc",
+            "moduleName": "iZettleSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePayments",
+        "mangledName": "$s10iZettleSDK01iA18SDKOfflinePaymentsC",
+        "moduleName": "iZettleSDK",
+        "intro_iOS": "18.0",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "Available"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKOfflinePaymentMinimalInfo",
+        "printedName": "iZettleSDKOfflinePaymentMinimalInfo",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "localTransactionId",
+            "printedName": "localTransactionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId10Foundation4UUIDVvp",
+            "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId10Foundation4UUIDVvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UUID",
+                    "printedName": "Foundation.UUID",
+                    "usr": "s:10Foundation4UUIDV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId10Foundation4UUIDVvg",
+                "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId10Foundation4UUIDVvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Decimal",
+                "printedName": "Foundation.Decimal",
+                "usr": "c:@SA@NSDecimal"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC6amountSo9NSDecimalavp",
+            "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC6amountSo9NSDecimalavp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Decimal",
+                    "printedName": "Foundation.Decimal",
+                    "usr": "c:@SA@NSDecimal"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC6amountSo9NSDecimalavg",
+                "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC6amountSo9NSDecimalavg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "merchantApprovedAt",
+            "printedName": "merchantApprovedAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18merchantApprovedAt10Foundation4DateVvp",
+            "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18merchantApprovedAt10Foundation4DateVvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18merchantApprovedAt10Foundation4DateVvg",
+                "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18merchantApprovedAt10Foundation4DateVvg",
+                "moduleName": "iZettleSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(localTransactionId:amount:creationDate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UUID",
+                "printedName": "Foundation.UUID",
+                "usr": "s:10Foundation4UUIDV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decimal",
+                "printedName": "Foundation.Decimal",
+                "usr": "c:@SA@NSDecimal"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId6amount12creationDateAC10Foundation4UUIDV_So9NSDecimalaAG0L0Vtcfc",
+            "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC18localTransactionId6amount12creationDateAC10Foundation4UUIDV_So9NSDecimalaAG0L0Vtcfc",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo(im)init",
+            "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoCACycfc",
+            "moduleName": "iZettleSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo",
+        "mangledName": "$s10iZettleSDK01iA28SDKOfflinePaymentMinimalInfoC",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKOfflinePaymentEvent",
+        "printedName": "iZettleSDKOfflinePaymentEvent",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "merchantApproved",
+            "printedName": "merchantApproved",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentEvent.Type) -> (iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO16merchantApprovedyAcA01iacD11MinimalInfoCcACmF",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO16merchantApprovedyAcA01iacD11MinimalInfoCcACmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "processingOnline",
+            "printedName": "processingOnline",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentEvent.Type) -> (iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO16processingOnlineyAcA01iacD11MinimalInfoCcACmF",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO16processingOnlineyAcA01iacD11MinimalInfoCcACmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "processedOnline",
+            "printedName": "processedOnline",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentEvent.Type) -> (iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo, iZettleSDK.iZettleSDKOfflinePaymentProcessingResult) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo, iZettleSDK.iZettleSDKOfflinePaymentProcessingResult) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo, iZettleSDK.iZettleSDKOfflinePaymentProcessingResult)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                            "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "iZettleSDKOfflinePaymentProcessingResult",
+                            "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult",
+                            "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO15processedOnlineyAcA01iacD11MinimalInfoC_AA01iacD16ProcessingResultCtcACmF",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO15processedOnlineyAcA01iacD11MinimalInfoC_AA01iacD16ProcessingResultCtcACmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "expired",
+            "printedName": "expired",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentEvent.Type) -> (iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo) -> iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentEvent",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentEvent",
+                        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO7expiredyAcA01iacD11MinimalInfoCcACmF",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO7expiredyAcA01iacD11MinimalInfoCcACmF",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "paymentInfo",
+            "printedName": "paymentInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO11paymentInfoAA01iacd7MinimalG0Cvp",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO11paymentInfoAA01iacd7MinimalG0Cvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKOfflinePaymentMinimalInfo",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentMinimalInfo",
+                    "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentMinimalInfo"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO11paymentInfoAA01iacd7MinimalG0Cvg",
+                "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO11paymentInfoAA01iacd7MinimalG0Cvg",
+                "moduleName": "iZettleSDK",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "processingResult",
+            "printedName": "processingResult",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "iZettleSDKOfflinePaymentProcessingResult",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult",
+                    "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO16processingResultAA01iacd10ProcessingG0CSgvp",
+            "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO16processingResultAA01iacd10ProcessingG0CSgvp",
+            "moduleName": "iZettleSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "iZettleSDKOfflinePaymentProcessingResult",
+                        "printedName": "iZettleSDK.iZettleSDKOfflinePaymentProcessingResult",
+                        "usr": "c:@M@iZettleSDK@objc(cs)iZettleSDKOfflinePaymentProcessingResult"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO16processingResultAA01iacd10ProcessingG0CSgvg",
+                "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO16processingResultAA01iacd10ProcessingG0CSgvg",
+                "moduleName": "iZettleSDK",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:10iZettleSDK01iA22SDKOfflinePaymentEventO",
+        "mangledName": "$s10iZettleSDK01iA22SDKOfflinePaymentEventO",
+        "moduleName": "iZettleSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -5214,214 +8299,68 @@
             "funcSelfKind": "NonMutating"
           },
           {
-            "kind": "Function",
-            "name": "charge",
-            "printedName": "charge(amount:enableTipping:reference:presentFrom:completion:)",
+            "kind": "Var",
+            "name": "currentAccount",
+            "printedName": "currentAccount",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "NSDecimalNumber",
-                "printedName": "Foundation.NSDecimalNumber",
-                "usr": "c:objc(cs)NSDecimalNumber"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
-              },
-              {
-                "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Swift.String?",
+                "printedName": "iZettleSDK.ZettleUserInfo?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "ZettleUserInfo",
+                    "printedName": "iZettleSDK.ZettleUserInfo",
+                    "usr": "c:@M@iZettleSDK@objc(cs)ZettleUserInfo"
                   }
                 ],
                 "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "UIViewController",
-                "printedName": "UIKit.UIViewController",
-                "usr": "c:objc(cs)UIViewController"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.iZettleSDKPaymentInfo?, (any Swift.Error)?) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Tuple",
-                    "printedName": "(iZettleSDK.iZettleSDKPaymentInfo?, (any Swift.Error)?)",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "iZettleSDK.iZettleSDKPaymentInfo?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "iZettleSDKPaymentInfo",
-                            "printedName": "iZettleSDK.iZettleSDKPaymentInfo",
-                            "usr": "c:objc(cs)iZettleSDKPaymentInfo"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "(any Swift.Error)?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "Error",
-                            "printedName": "any Swift.Error",
-                            "usr": "s:s5ErrorP"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      }
-                    ]
-                  }
-                ]
               }
             ],
-            "declKind": "Func",
-            "usr": "c:@CM@iZettleSDK@@objc(cs)iZettleSDK(im)chargeAmount:enableTipping:reference:presentFromViewController:completion:",
-            "mangledName": "$sSo10iZettleSDKCAAE6charge6amount13enableTipping9reference11presentFrom10completionySo15NSDecimalNumberC_SbSSSgSo16UIViewControllerCySo01iA14SDKPaymentInfoCSg_s5Error_pSgtctF",
+            "declKind": "Var",
+            "usr": "c:@CM@iZettleSDK@@objc(cs)iZettleSDK(py)currentAccount",
+            "mangledName": "$sSo10iZettleSDKCAAE14currentAccountAA0A8UserInfoCSgvp",
             "moduleName": "iZettleSDK",
-            "deprecated": true,
-            "objc_name": "chargeAmount:enableTipping:reference:presentFromViewController:completion:",
             "declAttributes": [
               "Dynamic",
               "ObjC",
-              "Available",
               "RawDocComment"
             ],
             "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "charge",
-            "printedName": "charge(amount:tippingStyle:reference:presentFrom:completion:)",
-            "children": [
+            "accessors": [
               {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "NSDecimalNumber",
-                "printedName": "Foundation.NSDecimalNumber",
-                "usr": "c:objc(cs)NSDecimalNumber"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "IZSDKTippingStyle",
-                "printedName": "iZettleSDK.IZSDKTippingStyle",
-                "usr": "c:@M@iZettleSDK@E@IZSDKTippingStyle"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "Optional",
+                    "printedName": "iZettleSDK.ZettleUserInfo?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ZettleUserInfo",
+                        "printedName": "iZettleSDK.ZettleUserInfo",
+                        "usr": "c:@M@iZettleSDK@objc(cs)ZettleUserInfo"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "UIViewController",
-                "printedName": "UIKit.UIViewController",
-                "usr": "c:objc(cs)UIViewController"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(iZettleSDK.iZettleSDKPaymentInfo?, (any Swift.Error)?) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Tuple",
-                    "printedName": "(iZettleSDK.iZettleSDKPaymentInfo?, (any Swift.Error)?)",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "iZettleSDK.iZettleSDKPaymentInfo?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "iZettleSDKPaymentInfo",
-                            "printedName": "iZettleSDK.iZettleSDKPaymentInfo",
-                            "usr": "c:objc(cs)iZettleSDKPaymentInfo"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      },
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Optional",
-                        "printedName": "(any Swift.Error)?",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "Error",
-                            "printedName": "any Swift.Error",
-                            "usr": "s:s5ErrorP"
-                          }
-                        ],
-                        "usr": "s:Sq"
-                      }
-                    ]
-                  }
-                ]
+                "declKind": "Accessor",
+                "usr": "c:@CM@iZettleSDK@@objc(cs)iZettleSDK(im)currentAccount",
+                "mangledName": "$sSo10iZettleSDKCAAE14currentAccountAA0A8UserInfoCSgvg",
+                "moduleName": "iZettleSDK",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
               }
-            ],
-            "declKind": "Func",
-            "usr": "c:@CM@iZettleSDK@@objc(cs)iZettleSDK(im)chargeAmount:tippingStyle:reference:presentFromViewController:completion:",
-            "mangledName": "$sSo10iZettleSDKCAAE6charge6amount12tippingStyle9reference11presentFrom10completionySo15NSDecimalNumberC_AA012IZSDKTippingF0OSSSgSo16UIViewControllerCySo01iA14SDKPaymentInfoCSg_s5Error_pSgtctF",
-            "moduleName": "iZettleSDK",
-            "deprecated": true,
-            "objc_name": "chargeAmount:tippingStyle:reference:presentFromViewController:completion:",
-            "declAttributes": [
-              "Dynamic",
-              "ObjC",
-              "Available",
-              "RawDocComment"
-            ],
-            "isFromExtension": true,
-            "funcSelfKind": "NonMutating"
+            ]
           },
           {
             "kind": "Function",
@@ -5642,6 +8581,131 @@
             ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "charge",
+            "printedName": "charge(amount:processingStrategy:tippingConfiguration:reference:payPalPartnerPayeePricingTierId:presentFrom:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSDecimalNumber",
+                "printedName": "Foundation.NSDecimalNumber",
+                "usr": "c:objc(cs)NSDecimalNumber"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProcessingStrategy",
+                "printedName": "iZettleSDK.ProcessingStrategy",
+                "usr": "c:@M@iZettleSDK@E@iZettleSDKProcessingStrategy"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "IZSDKTippingConfiguration",
+                "printedName": "iZettleSDK.IZSDKTippingConfiguration",
+                "usr": "c:@M@iZettleSDK@objc(cs)IZSDKTippingConfiguration"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "((any iZettleSDK.iZettleSDKPaymentInfoProtocol)?, (any Swift.Error)?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "((any iZettleSDK.iZettleSDKPaymentInfoProtocol)?, (any Swift.Error)?)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any iZettleSDK.iZettleSDKPaymentInfoProtocol)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "iZettleSDKPaymentInfoProtocol",
+                            "printedName": "any iZettleSDK.iZettleSDKPaymentInfoProtocol",
+                            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "(any Swift.Error)?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@iZettleSDK@@objc(cs)iZettleSDK(im)chargeAmount:processingStrategy:tippingConfiguration:reference:payPalPartnerPayeePricingTierId:presentFromViewController:completion:",
+            "mangledName": "$sSo10iZettleSDKCAAE6charge6amount18processingStrategy20tippingConfiguration9reference31payPalPartnerPayeePricingTierId11presentFrom10completionySo15NSDecimalNumberC_AA010ProcessingF0OAA012IZSDKTippingH0CSSSgAQSo16UIViewControllerCyAA01iA22SDKPaymentInfoProtocol_pSg_s5Error_pSgtctF",
+            "moduleName": "iZettleSDK",
+            "intro_iOS": "18.0",
+            "objc_name": "chargeAmount:processingStrategy:tippingConfiguration:reference:payPalPartnerPayeePricingTierId:presentFromViewController:completion:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Available",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -5724,239 +8788,436 @@
             "mangledName": "$ss28CustomDebugStringConvertibleP"
           }
         ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "iZettleSDKPaymentInfo",
+        "printedName": "iZettleSDKPaymentInfo",
+        "declKind": "Class",
+        "usr": "c:objc(cs)iZettleSDKPaymentInfo",
+        "moduleName": "iZettleSDK",
+        "isOpen": true,
+        "objc_name": "iZettleSDKPaymentInfo",
+        "declAttributes": [
+          "ObjC",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "iZettleSDKPaymentInfoProtocol",
+            "printedName": "iZettleSDKPaymentInfoProtocol",
+            "usr": "c:@M@iZettleSDK@objc(pl)iZettleSDKPaymentInfoProtocol",
+            "mangledName": "$s10iZettleSDK01iA22SDKPaymentInfoProtocolP"
+          }
+        ]
       }
     ],
     "json_format_version": 8
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/ProcessingStrategy.swift",
+      "kind": "IntegerLiteral",
+      "offset": 419,
+      "length": 11,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/ProcessingStrategy.swift",
+      "kind": "IntegerLiteral",
+      "offset": 596,
+      "length": 15,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
       "kind": "BooleanLiteral",
-      "offset": 712,
+      "offset": 2098,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
       "kind": "StringLiteral",
-      "offset": 1103,
+      "offset": 2685,
       "length": 25,
       "value": "\"iZettle SDK not started\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19053,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19058,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19117,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19122,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19181,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19186,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKHelper.swift",
       "kind": "StringLiteral",
-      "offset": 12049,
+      "offset": 21776,
       "length": 40,
       "value": "\"com.izettle.payments-sdk-ios.exception\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2576,
+      "offset": 2665,
       "length": 8,
       "value": "\"userId\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2606,
+      "offset": 2695,
       "length": 16,
       "value": "\"organisationId\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2652,
+      "offset": 2741,
       "length": 9,
       "value": "\"country\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2684,
+      "offset": 2773,
       "length": 15,
       "value": "\"currency_code\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2723,
+      "offset": 2812,
       "length": 12,
       "value": "\"publicName\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2761,
+      "offset": 2850,
       "length": 10,
       "value": "\"timeZone\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2807,
+      "offset": 2896,
       "length": 22,
       "value": "\"maxTippingPercentage\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ZettleUserInfo.swift",
       "kind": "StringLiteral",
-      "offset": 2872,
+      "offset": 2961,
       "length": 22,
       "value": "\"minTippingPercentage\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
       "kind": "StringLiteral",
       "offset": 285,
       "length": 36,
       "value": "\"com.izettle.sdk.authprovider.error\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
       "kind": "IntegerLiteral",
       "offset": 409,
       "length": 4,
       "value": "-202"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
       "kind": "IntegerLiteral",
       "offset": 444,
       "length": 4,
       "value": "-203"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
       "kind": "IntegerLiteral",
       "offset": 476,
       "length": 4,
       "value": "-300"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKAuthorization.swift",
       "kind": "IntegerLiteral",
       "offset": 516,
       "length": 4,
       "value": "-501"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
       "kind": "StringLiteral",
       "offset": 271,
       "length": 29,
       "value": "\"com.izettle.sdk.token.error\""
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
       "kind": "IntegerLiteral",
       "offset": 370,
       "length": 4,
       "value": "-600"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
       "kind": "IntegerLiteral",
       "offset": 399,
       "length": 4,
       "value": "-603"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOAuthToken.swift",
       "kind": "IntegerLiteral",
       "offset": 423,
       "length": 4,
       "value": "-604"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 363,
+      "length": 8,
+      "value": "\"amount\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 469,
+      "length": 16,
+      "value": "\"gratuityAmount\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 578,
+      "length": 17,
+      "value": "\"referenceNumber\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 673,
+      "length": 11,
+      "value": "\"entryMode\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 766,
+      "length": 15,
+      "value": "\"obfuscatedPan\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 859,
+      "length": 11,
+      "value": "\"cardBrand\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 943,
+      "length": 5,
+      "value": "\"AID\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 1021,
+      "length": 5,
+      "value": "\"TSI\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 1099,
+      "length": 5,
+      "value": "\"TVR\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 1189,
+      "length": 17,
+      "value": "\"applicationName\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/iZettleSDKOfflinePaymentInfo.swift",
+      "kind": "StringLiteral",
+      "offset": 1287,
+      "length": 20,
+      "value": "\"localTransactionId\""
+    },
+    {
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 758,
+      "offset": 677,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 805,
+      "offset": 724,
       "length": 13,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 861,
+      "offset": 780,
       "length": 6,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 913,
+      "offset": 832,
       "length": 10,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1452,
+      "offset": 1371,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1499,
+      "offset": 1418,
       "length": 13,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1555,
-      "length": 6,
-      "value": "2"
-    },
-    {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1607,
-      "length": 10,
-      "value": "3"
-    },
-    {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2146,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2193,
-      "length": 13,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2255,
+      "offset": 1480,
       "length": 12,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 2415,
+      "offset": 1640,
       "length": 20,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/zLuvj4rQTFOwKQuqRNMDrQ\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
+      "filePath": "\/Users\/ferrari\/.harness-delegate\/tmp\/harness\/7sdnqKWbRz2yeRh5Gwk5bw\/iZettleSDK\/Sources\/ReaderPayments\/IZSDKTippingConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 2731,
+      "offset": 1956,
       "length": 13,
       "value": "4"
     }

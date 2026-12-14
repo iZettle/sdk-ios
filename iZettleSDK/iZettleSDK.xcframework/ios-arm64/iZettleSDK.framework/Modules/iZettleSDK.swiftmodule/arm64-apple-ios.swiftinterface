@@ -1,13 +1,25 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
-// swift-module-flags: -target arm64-apple-ios12.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name iZettleSDK
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target arm64-apple-ios14.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name iZettleSDK
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
 import Foundation
 import Swift
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 @_exported import iZettleSDK
+@objc(iZettleSDKProcessingStrategy) public enum ProcessingStrategy : Swift.Int {
+  case onlineOnly
+  case offlineOnly
+  case onlinePreferred
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.Int)
+  #endif
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
 extension iZettleSDK {
   @available(*, deprecated, message: "Use presentSettings(from:configuration:) instead.")
   @objc(presentSettingsFromViewController:) dynamic public func presentSettings(from viewController: UIKit.UIViewController)
@@ -25,7 +37,9 @@ extension iZettleSDK {
   @objc final public let timeZone: Foundation.TimeZone
   @objc final public let maxTippingPercentage: Foundation.NSDecimalNumber?
   @objc final public let minTippingPercentage: Foundation.NSDecimalNumber?
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(userId: Swift.String, country: Swift.String, currency: Swift.String, publicName: Swift.String, organizationId: Swift.String, timeZone: Foundation.TimeZone, maxTippingPercentage: Foundation.NSDecimalNumber?, minTippingPercentage: Foundation.NSDecimalNumber?)
+  #endif
   @objc override final public var description: Swift.String {
     @objc get
   }
@@ -38,28 +52,76 @@ extension ZettleUserInfo {
   @objc func userDidLogin(with info: ZettleUserInfo)
   @objc func userDidLogout()
 }
+@objc @objcMembers final public class iZettleSDKOfflinePaymentProcessingResult : ObjectiveC.NSObject {
+  @objc final public let approved: Swift.Bool
+  @objc final public let localTransactionId: Foundation.UUID
+  @objc final public let paymentInfo: iZettleSDKPaymentInfo
+  @objc public init(approved: Swift.Bool, paymentInfo: iZettleSDKPaymentInfo, localTransactionId: Foundation.UUID)
+  @objc deinit
+}
 public let iZettleSDKAuthorizationProviderErrorDomain: Foundation.NSErrorDomain
 public enum iZettleSDKAuthorizationProviderError : Swift.Int {
   case callbackURLInvalid
   case callbackURLMissing
   case clientIdInvalid
   case presentationNotPossible
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
   }
 }
 @objc final public class iZettleSDKAuthorization : ObjectiveC.NSObject, iZettleSDKAuthorizationProvider {
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(clientID: Swift.String, callbackURL: Foundation.URL, enforcedUserAccount: @autoclosure @escaping () -> Swift.String? = nil) throws
+  #endif
   @objc deinit
+}
+extension iZettleSDKAuthorization {
+  @objc final public func authorizeAccount(completion: @escaping iZettleAuthorizationCompletion)
+  @objc final public func verifyAccount(uuid: Foundation.UUID, completion: @escaping iZettleAuthorizationCompletion)
+}
+extension iZettleSDK {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var currentAccount: ZettleUserInfo? {
+    @objc get
+  }
+  #endif
+}
+@objc public protocol iZettleSDKPaymentInfoProtocol {
+  @objc var amount: Foundation.NSDecimalNumber { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc var gratuityAmount: Foundation.NSDecimalNumber? { get }
+  #endif
+  @objc var referenceNumber: Swift.String { get }
+  @objc var entryMode: Swift.String { get }
+  @objc var obfuscatedPan: Swift.String { get }
+  @objc var cardBrand: Swift.String { get }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(AID) var aid: Swift.String? { get }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(TSI) var tsi: Swift.String? { get }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc(TVR) var tvr: Swift.String? { get }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc var applicationName: Swift.String? { get }
+  #endif
+}
+extension iZettleSDKPaymentInfo : iZettleSDKPaymentInfoProtocol {
 }
 public let iZettleSDKOAuthTokenErrorDomain: Foundation.NSErrorDomain
 public enum iZettleSDKOAuthTokenError : Swift.Int {
   case dataMissing
   case scopeMissing
   case expired
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.Int)
+  #endif
   public typealias RawValue = Swift.Int
   public var rawValue: Swift.Int {
     get
@@ -67,28 +129,66 @@ public enum iZettleSDKOAuthTokenError : Swift.Int {
 }
 @objc public class iZettleSDKOAuthToken : ObjectiveC.NSObject {
   @objc convenience public init(data: Foundation.Data) throws
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc public init(accessToken: Swift.String, expiresIn: Swift.Int, refreshToken: Swift.String?) throws
+  #endif
   @objc deinit
 }
-@available(*, deprecated, message: "Use IZZettleReaderTippingStyle and IZPayPalReaderTippingStyle instead.")
-@objc public enum IZSDKTippingStyle : Swift.UInt {
-  case none = 0
-  case marketDefault
-  case amount
-  case percentage
-  public init?(rawValue: Swift.UInt)
-  @available(*, deprecated, message: "Use IZZettleReaderTippingStyle and IZPayPalReaderTippingStyle instead.")
-  public typealias RawValue = Swift.UInt
-  public var rawValue: Swift.UInt {
-    get
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class iZettleSDKOfflinePaymentInfo : ObjectiveC.NSObject, iZettleSDKPaymentInfoProtocol {
+  @objc final public let dictionary: [Swift.String : Any]
+  @objc final public var amount: Foundation.NSDecimalNumber {
+    @objc get
   }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public var gratuityAmount: Foundation.NSDecimalNumber? {
+    @objc get
+  }
+  #endif
+  @objc final public var referenceNumber: Swift.String {
+    @objc get
+  }
+  @objc final public var entryMode: Swift.String {
+    @objc get
+  }
+  @objc final public var obfuscatedPan: Swift.String {
+    @objc get
+  }
+  @objc final public var cardBrand: Swift.String {
+    @objc get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public var aid: Swift.String? {
+    @objc get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public var tsi: Swift.String? {
+    @objc get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public var tvr: Swift.String? {
+    @objc get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public var applicationName: Swift.String? {
+    @objc get
+  }
+  #endif
+  @objc final public var localTransactionId: Foundation.UUID {
+    @objc get
+  }
+  @objc deinit
 }
 @objc public enum IZZettleReaderTippingStyle : Swift.UInt {
   case none = 0
   case marketDefault
   case amount
   case percentage
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt)
+  #endif
   public typealias RawValue = Swift.UInt
   public var rawValue: Swift.UInt {
     get
@@ -100,7 +200,9 @@ public enum iZettleSDKOAuthTokenError : Swift.Int {
   case customAmount
   case predefinedPercentage
   case sdkConfigured
+  #if compiler(>=5.3) && $NonescapableTypes
   public init?(rawValue: Swift.UInt)
+  #endif
   public typealias RawValue = Swift.UInt
   public var rawValue: Swift.UInt {
     get
@@ -132,23 +234,34 @@ public typealias iZettleAuthorizationCompletion = (_ tokenData: iZettleSDKOAuthT
   @objc func verifyAccount(uuid: Foundation.UUID, completion: @escaping iZettleAuthorizationCompletion)
 }
 extension iZettleSDK {
-  @available(*, deprecated, message: "Use charge(amount:tippingConfiguration:... to specify tipping style preferences for each reader type")
-  @objc(chargeAmount:enableTipping:reference:presentFromViewController:completion:) dynamic public func charge(amount: Foundation.NSDecimalNumber, enableTipping: Swift.Bool, reference: Swift.String?, presentFrom viewController: UIKit.UIViewController, completion: @escaping iZettleSDKOperationCompletion)
-  @available(*, deprecated, message: "Use charge(amount:tippingConfiguration:... to specify tipping style preferences for each reader type")
-  @objc(chargeAmount:tippingStyle:reference:presentFromViewController:completion:) dynamic public func charge(amount: Foundation.NSDecimalNumber, tippingStyle: IZSDKTippingStyle, reference: Swift.String?, presentFrom viewController: UIKit.UIViewController, completion: @escaping iZettleSDKOperationCompletion)
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc(chargeAmount:tippingConfiguration:reference:presentFromViewController:completion:) dynamic public func charge(amount: Foundation.NSDecimalNumber, tippingConfiguration: IZSDKTippingConfiguration, reference: Swift.String?, presentFrom viewController: UIKit.UIViewController, completion: @escaping iZettleSDKOperationCompletion)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @objc(chargeAmount:tippingConfiguration:reference:payPalPartnerPayeePricingTierId:presentFromViewController:completion:) dynamic public func charge(amount: Foundation.NSDecimalNumber, tippingConfiguration: IZSDKTippingConfiguration, reference: Swift.String?, payPalPartnerPayeePricingTierId: Swift.String?, presentFrom viewController: UIKit.UIViewController, completion: @escaping iZettleSDKOperationCompletion)
+  #endif
+  public typealias iZettleSDKChargeCompletion = ((any iZettleSDKPaymentInfoProtocol)?, (any Swift.Error)?) -> Swift.Void
+  #if compiler(>=5.3) && $NonescapableTypes
+  @available(iOS 18.0, *)
+  @objc(chargeAmount:processingStrategy:tippingConfiguration:reference:payPalPartnerPayeePricingTierId:presentFromViewController:completion:) dynamic public func charge(amount: Foundation.NSDecimalNumber, processingStrategy: ProcessingStrategy, tippingConfiguration: IZSDKTippingConfiguration, reference: Swift.String?, payPalPartnerPayeePricingTierId: Swift.String?, presentFrom viewController: UIKit.UIViewController, completion: @escaping iZettleSDKChargeCompletion)
+  #endif
 }
 extension iZettleSDKOAuthTokenError : Foundation.LocalizedError {
+  #if compiler(>=5.3) && $NonescapableTypes
   public var errorDescription: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var failureReason: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var recoverySuggestion: Swift.String? {
     get
   }
+  #endif
 }
 extension iZettleSDKOAuthTokenError : Foundation.CustomNSError {
   public var errorCode: Swift.Int {
@@ -162,15 +275,21 @@ extension iZettleSDKOAuthTokenError : Foundation.CustomNSError {
   }
 }
 extension iZettleSDKAuthorizationProviderError : Foundation.LocalizedError {
+  #if compiler(>=5.3) && $NonescapableTypes
   public var errorDescription: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var failureReason: Swift.String? {
     get
   }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   public var recoverySuggestion: Swift.String? {
     get
   }
+  #endif
 }
 extension iZettleSDKAuthorizationProviderError : Foundation.CustomNSError {
   public var errorCode: Swift.Int {
@@ -183,18 +302,63 @@ extension iZettleSDKAuthorizationProviderError : Foundation.CustomNSError {
     get
   }
 }
+@objc public class iZettleSDKOfflinePaymentLimits : ObjectiveC.NSObject {
+  @objc final public let maximumAmount: Foundation.NSDecimalNumber?
+  @objc final public let totalAmountLimit: Foundation.NSDecimalNumber?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public init(maximumAmount: Foundation.NSDecimalNumber? = nil, totalAmountLimit: Foundation.NSDecimalNumber? = nil)
+  #endif
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers @available(iOS 18.0, *)
+@objc final public class iZettleSDKOfflinePayments : ObjectiveC.NSObject {
+  @objc final public var totalStoredAmount: Foundation.NSDecimalNumber {
+    @objc get
+  }
+  @objc deinit
+  final public func offlineEvents() -> _Concurrency.AsyncStream<iZettleSDKOfflinePaymentEvent>
+  final public func uniqueOfflineEvents() -> _Concurrency.AsyncStream<[iZettleSDKOfflinePaymentEvent]>
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func setLimits(_ offlinePaymentLimits: iZettleSDKOfflinePaymentLimits?) throws
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func limits() -> iZettleSDKOfflinePaymentLimits?
+  #endif
+  @objc final public func verifyOfflinePaymentSupport() throws
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc final public func verifyOfflinePaymentReadiness(amount: Foundation.NSDecimalNumber? = nil) throws
+  #endif
+}
+@objc public class iZettleSDKOfflinePaymentMinimalInfo : ObjectiveC.NSObject {
+  final public let localTransactionId: Foundation.UUID
+  final public let amount: Foundation.Decimal
+  final public let merchantApprovedAt: Foundation.Date
+  public init(localTransactionId: Foundation.UUID, amount: Foundation.Decimal, creationDate: Foundation.Date)
+  @objc deinit
+}
+public enum iZettleSDKOfflinePaymentEvent {
+  case merchantApproved(iZettleSDKOfflinePaymentMinimalInfo)
+  case processingOnline(iZettleSDKOfflinePaymentMinimalInfo)
+  case processedOnline(iZettleSDKOfflinePaymentMinimalInfo, iZettleSDKOfflinePaymentProcessingResult)
+  case expired(iZettleSDKOfflinePaymentMinimalInfo)
+  public var paymentInfo: iZettleSDKOfflinePaymentMinimalInfo {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var processingResult: iZettleSDKOfflinePaymentProcessingResult? {
+    get
+  }
+  #endif
+}
+extension ProcessingStrategy : Swift.Equatable {}
+extension ProcessingStrategy : Swift.Hashable {}
+extension ProcessingStrategy : Swift.RawRepresentable {}
 extension iZettleSDKAuthorizationProviderError : Swift.Equatable {}
 extension iZettleSDKAuthorizationProviderError : Swift.Hashable {}
 extension iZettleSDKAuthorizationProviderError : Swift.RawRepresentable {}
 extension iZettleSDKOAuthTokenError : Swift.Equatable {}
 extension iZettleSDKOAuthTokenError : Swift.Hashable {}
 extension iZettleSDKOAuthTokenError : Swift.RawRepresentable {}
-@available(*, deprecated, message: "Use IZZettleReaderTippingStyle and IZPayPalReaderTippingStyle instead.")
-extension IZSDKTippingStyle : Swift.Equatable {}
-@available(*, deprecated, message: "Use IZZettleReaderTippingStyle and IZPayPalReaderTippingStyle instead.")
-extension IZSDKTippingStyle : Swift.Hashable {}
-@available(*, deprecated, message: "Use IZZettleReaderTippingStyle and IZPayPalReaderTippingStyle instead.")
-extension IZSDKTippingStyle : Swift.RawRepresentable {}
 extension IZZettleReaderTippingStyle : Swift.Equatable {}
 extension IZZettleReaderTippingStyle : Swift.Hashable {}
 extension IZZettleReaderTippingStyle : Swift.RawRepresentable {}

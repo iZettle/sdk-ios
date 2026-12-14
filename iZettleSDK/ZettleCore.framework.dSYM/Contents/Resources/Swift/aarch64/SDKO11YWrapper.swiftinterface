@@ -1,0 +1,227 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.1 effective-5.10 (swiftlang-6.2.1.4.8 clang-1700.4.4.1)
+// swift-module-flags: -target arm64-apple-ios14.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -module-name SDKO11YWrapper
+// swift-module-flags-ignorable:  -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.1
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+public class O11YConfiguration {
+  final public let crashReporting: SDKO11YWrapper.O11YCrashReporting
+  final public let environment: SDKO11YWrapper.O11YEnvironment
+  final public let appId: Swift.String
+  final public let clientToken: Swift.String
+  final public let instanceName: Swift.String
+  final public let serviceName: Swift.String?
+  final public let version: Swift.String?
+  final public let tracedHosts: Swift.Set<Swift.String>
+  final public let networkTracingFilter: (any Foundation.URLSessionDataDelegate.Type)?
+  final public let errorStackModulesToObserve: [Swift.String]?
+  final public let crashStackModulesToObserve: [Swift.String]?
+  final public let resourceDomainsToObserve: [Swift.String]?
+  final public let longTaskEventFilter: (any SDKO11YWrapper.O11YEventFiltering)?
+  final public let uiKitViewEventFilter: (any SDKO11YWrapper.O11YEventFiltering)?
+  final public let uiKitActionEventFilter: (any SDKO11YWrapper.O11YEventFiltering)?
+  final public let swiftUIViewEventFilter: (any SDKO11YWrapper.O11YEventFiltering)?
+  final public let swiftUIActionEventFilter: (any SDKO11YWrapper.O11YEventFiltering)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(crashReporting: SDKO11YWrapper.O11YCrashReporting, environment: SDKO11YWrapper.O11YEnvironment, appId: Swift.String, clientToken: Swift.String, instanceName: Swift.String, serviceName: Swift.String?, version: Swift.String? = nil, tracedHosts: Swift.Set<Swift.String> = [], traceNetworkCallsFrom networkTracingFilter: (any Foundation.URLSessionDataDelegate.Type)? = nil, trackErrorStackModulesFrom errorStackModulesToObserve: [Swift.String]? = nil, trackCrashStackModulesFrom crashStackModulesToObserve: [Swift.String]? = nil, trackResourceDomainsFrom resourceDomainsToObserve: [Swift.String]? = nil, trackLongTaskEventsFrom longTaskEventFilter: (any SDKO11YWrapper.O11YEventFiltering)? = nil, trackUIKitViewEventsFrom uiKitViewEventFilter: (any SDKO11YWrapper.O11YEventFiltering)? = nil, trackUIKitActionEventsFrom uiKitActionEventFilter: (any SDKO11YWrapper.O11YEventFiltering)? = nil, trackSwiftUIViewEventsFrom swiftUIViewEventFilter: (any SDKO11YWrapper.O11YEventFiltering)? = nil, trackSwiftUIActionEventsFrom swiftUIActionEventFilter: (any SDKO11YWrapper.O11YEventFiltering)? = nil)
+  #endif
+  @objc deinit
+}
+final public class O11YConfigurationBuilder {
+  public init()
+  final public func addCrashReporting(_ crashReporting: SDKO11YWrapper.O11YCrashReporting) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addEnvironment(_ env: SDKO11YWrapper.O11YEnvironment) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addAppId(_ appId: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addClientToken(_ token: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addInstanceName(_ name: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addServiceName(_ name: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func setVersion(_ version: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addTracedHosts(_ hosts: Swift.Set<Swift.String>) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func addTracedHost(_ host: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func traceNetworkCallsFrom(_ delegateClass: any Foundation.URLSessionDataDelegate.Type) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackErrorStackModules(from errorStackModulesToObserve: [Swift.String]) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackErrorStackModule(_ errorStackModuleToObserve: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackCrashStackModules(from crashStackModulesToObserve: [Swift.String]) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackCrashStackModule(_ crashStackModuleToObserve: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackResourceDomains(from resourceDomainsToObserve: [Swift.String]) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackResourceDomain(_ resourceDomainToObserve: Swift.String) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackLongTaskEvents(from filter: any SDKO11YWrapper.O11YEventFiltering) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackUIKitViewEvents(from filter: any SDKO11YWrapper.O11YEventFiltering) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackUIKitActionEvents(from filter: any SDKO11YWrapper.O11YEventFiltering) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackSwiftUIViewEvents(from filter: any SDKO11YWrapper.O11YEventFiltering) -> SDKO11YWrapper.O11YConfigurationBuilder
+  final public func trackSwiftUIActionEvents(from filter: any SDKO11YWrapper.O11YEventFiltering) -> SDKO11YWrapper.O11YConfigurationBuilder
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func build() -> SDKO11YWrapper.O11YConfiguration?
+  #endif
+  @objc deinit
+}
+public enum O11YCrashReporting {
+  case host
+  case guest
+  public static func == (a: SDKO11YWrapper.O11YCrashReporting, b: SDKO11YWrapper.O11YCrashReporting) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum O11YEnvironment : Swift.String {
+  case production
+  case staging
+  case sandbox
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public enum O11YInstanceName : Swift.String {
+  case pos
+  case sdk
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public class POSProdO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil)
+  #endif
+  @objc deinit
+}
+public class POSSandboxO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil)
+  #endif
+  @objc deinit
+}
+public class POSStageO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil)
+  #endif
+  @objc deinit
+}
+public class SDKProdO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(forVersion version: Swift.String? = nil, traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil, crashReportingAs: SDKO11YWrapper.O11YCrashReporting = .host, trackCrashStackModulesFrom crashStackModulesToObserve: [Swift.String]? = nil)
+  #endif
+  @objc deinit
+}
+public class SDKSandboxO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(forVersion version: Swift.String? = nil, traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil, crashReportingAs: SDKO11YWrapper.O11YCrashReporting = .host, trackCrashStackModulesFrom crashStackModulesToObserve: [Swift.String]? = nil)
+  #endif
+  @objc deinit
+}
+public class SDKStageO11YConfiguration : SDKO11YWrapper.O11YConfiguration {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(forVersion version: Swift.String? = nil, traceNetworkCallsFrom: (any Foundation.URLSessionDataDelegate.Type)? = nil, crashReportingAs: SDKO11YWrapper.O11YCrashReporting = .host, trackCrashStackModulesFrom crashStackModulesToObserve: [Swift.String]? = nil)
+  #endif
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class NoOpCustomAttributeTracker {
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackBuildNumber(_ buildNumber: Swift.String?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackUserId(_ id: Swift.Int64?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackUserUUID(_ uuid: Swift.String?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackOrganizationUUID(_ uuid: Swift.String?)
+  #endif
+  final public func trackFeatureFlagUse(withName name: Swift.String, value: any Swift.Encodable)
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackAttribute(key: Swift.String, value: Swift.String?)
+  #endif
+  final public func trackAction(name actionName: Swift.String)
+  final public func trackAction(name actionName: Swift.String, attributes: [Swift.String : any Swift.Encodable])
+  final public func trackNonFatalError(error: any Swift.Error, attributes: [Swift.String : any Swift.Encodable] = [:])
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackNonFatalError(message: Swift.String, type: Swift.String?, stack: Swift.String?, attributes: [Swift.String : any Swift.Encodable], file: Swift.StaticString?, line: Swift.UInt?)
+  #endif
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class O11YCustomAttributeTracker {
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackBuildNumber(_ number: Swift.String?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackUserId(_ id: Swift.Int64?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackUserUUID(_ uuid: Swift.String?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackOrgUUID(_ uuid: Swift.String?)
+  #endif
+  final public func trackAttribute(key: Swift.String, value: Swift.String)
+  final public func trackAction(name actionName: Swift.String)
+  final public func trackAction(name actionName: Swift.String, attributes: [Swift.String : any Swift.Encodable])
+  final public func trackNonFatalError(error: any Swift.Error, attributes: [Swift.String : any Swift.Encodable] = [:])
+  #if compiler(>=5.3) && $NonescapableTypes
+  final public func trackNonFatalError(message: Swift.String, type: Swift.String?, stack: Swift.String?, attributes: [Swift.String : any Swift.Encodable] = [:], file: Swift.StaticString?, line: Swift.UInt?)
+  #endif
+  @objc deinit
+}
+public enum O11YEventFilterAudience {
+  case pos
+  case sdk
+  case frameworks(Swift.Set<Swift.String>)
+  case all
+}
+public protocol O11YEventFiltering {
+  func shouldTrackEvent(for value: Swift.String) -> Swift.Bool
+}
+public struct ModuleEventFilter {
+  public init(audience: SDKO11YWrapper.O11YEventFilterAudience)
+  public func shouldTrackEvent(for value: Swift.String) -> Swift.Bool
+}
+public struct BundleIdEventFilter {
+  public init(audience: SDKO11YWrapper.O11YEventFilterAudience)
+  public func shouldTrackEvent(for value: Swift.String) -> Swift.Bool
+}
+public struct ViewUrlEventFilter : SDKO11YWrapper.O11YEventFiltering {
+  public init(audience: SDKO11YWrapper.O11YEventFilterAudience)
+  public func shouldTrackEvent(for value: Swift.String) -> Swift.Bool
+}
+@_hasMissingDesignatedInitializers final public class NoOpO11YInstance : SDKO11YWrapper.O11YInstance {
+  final public var instanceName: Swift.String
+  final public var customAttributeTracker: SDKO11YWrapper.O11YCustomAttributeTracker
+  final public func stopObservability()
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers final public class O11Y {
+  final public var o11yInstances: [any SDKO11YWrapper.O11YInstance]
+  public static let shared: SDKO11YWrapper.O11Y
+  final public func startObservability(with configuration: SDKO11YWrapper.O11YConfiguration)
+  final public func stopObservability(forInstanceWithName name: Swift.String)
+  final public func instance(withName name: SDKO11YWrapper.O11YInstanceName) -> any SDKO11YWrapper.O11YInstance
+  final public func instance(withName name: Swift.String) -> any SDKO11YWrapper.O11YInstance
+  @objc deinit
+}
+public protocol O11YInstance {
+  var instanceName: Swift.String { get }
+  var customAttributeTracker: SDKO11YWrapper.O11YCustomAttributeTracker { get }
+  func stopObservability()
+}
+extension SDKO11YWrapper.O11YCrashReporting : Swift.Equatable {}
+extension SDKO11YWrapper.O11YCrashReporting : Swift.Hashable {}
+extension SDKO11YWrapper.O11YEnvironment : Swift.Equatable {}
+extension SDKO11YWrapper.O11YEnvironment : Swift.Hashable {}
+extension SDKO11YWrapper.O11YEnvironment : Swift.RawRepresentable {}
+extension SDKO11YWrapper.O11YInstanceName : Swift.Equatable {}
+extension SDKO11YWrapper.O11YInstanceName : Swift.Hashable {}
+extension SDKO11YWrapper.O11YInstanceName : Swift.RawRepresentable {}
+extension SDKO11YWrapper.ModuleEventFilter : SDKO11YWrapper.O11YEventFiltering {}
+extension SDKO11YWrapper.BundleIdEventFilter : SDKO11YWrapper.O11YEventFiltering {}

@@ -9,13 +9,6 @@ def get_changelog_latest_release()
         step_name: "Prepare Changelog for Release")
 end
 
-def update_podspec(release_version)
-    sh("mv ../iZettleSDK.podspec ../iZettleSDK-old.podspec", step_name: "Copy podfile")
-    sh("sed -e \"3s/'.*.'/'#{release_version}'/\" ../iZettleSDK-old.podspec > ../iZettleSDK.podspec",
-        step_name: "Update s.version key with GitHub Tag")
-    sh("cat ../iZettleSDK.podspec", step_name: "iZettleSDK.podspec podspec content")
-end
-
 def check_release_available(release_version)
     release = get_github_release(url: ENV['REPO_NAME'],
                                 version: release_version,
@@ -49,17 +42,6 @@ platform :ios do
                 step_name: "Check if version exists in the changelog")
           rescue => ex
             UI.user_error!("Changelog is missing changes for the latest version #{release_version}")
-          end
-    end
-
-    desc 'Check Podspec'
-    lane :check_podspec do
-        release_version = get_version_number()
-        begin
-            is_new_version_present = sh("grep -q #{release_version} ../iZettleSDK.podspec",
-                step_name: "Check if version exists in the Podspec")
-          rescue => ex
-            UI.user_error!("Podspec is missing changes for the latest version #{release_version}")
           end
     end
 
@@ -99,11 +81,5 @@ platform :ios do
         else
             UI.user_error!("Release for #{release_version} was not created. Please check the logs for more info")
         end
-    end
-
-    desc 'Cocapods Release'
-    lane :cocapods_release do
-        # Release via pod trunk
-        sh("pod trunk push #{ENV['GITHUB_WORKSPACE']}/iZettleSDK.podspec")
     end
 end
