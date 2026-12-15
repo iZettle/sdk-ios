@@ -1,11 +1,12 @@
 // swift-tools-version: 5.7
 import PackageDescription
 
-let version = "4.70.4"
+let version = "5.2.2"
 let frameworks = [
-    "iZettleSDK": "3dbeb9d230973e82508072da8650e5e777322a75d1461bf317ab3864471e7b2e",
-    "iZettlePayments": "47ef33a2fe781895c3492f980732500e6c43cbebf7099b487e280184e24f8311",
-    "PPRiskMagnes": "f3d63ca13f921e1f51c4a407684162316293a127ac25364ee1eb07a2487f8f65"
+    "iZettleSDK": "1a5670be015b93ca40100ba1164bf2e97ed136171f0dc51e91187060051b62a7",
+    "ZettleCore": "d0d015311b920905e8e2be4dd0a37563d976aa4ffe8b53787712204cd412bde1",
+    "iZettlePayments": "f97c990071f6c9e7d00fa0fee9d78e4dffb696278105fb8690cc7cfc7cfd9b32",
+    "PPRiskMagnes": "b69f84b6ad9c0a5208be76c226853ddfe44eb64e0e5f902ed31a5e83c7f65a59"
 ]
 
 let package = Package(

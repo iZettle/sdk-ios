@@ -4,117 +4,13 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>Account.momd/Account (history).mom</key>
-		<data>
-		x102rzSP+ZWfYk8XXVVTqh7OaJA=
-		</data>
-		<key>Account.momd/Account (new config).mom</key>
-		<data>
-		wUuoTahV91O6oHn8ygCOK8bDSP4=
-		</data>
-		<key>Account.momd/Account (new product library).mom</key>
-		<data>
-		WvsnWqjaSYk6GyjBRLdAMyU6RY8=
-		</data>
-		<key>Account.momd/Account 4.10 (cash register).mom</key>
-		<data>
-		rgb8WUcA56lhwNI73BVdmVCaL1o=
-		</data>
-		<key>Account.momd/Account 4.11 (inventory).mom</key>
-		<data>
-		bnnmO5afhTzNHBtpV1seBFRgQWk=
-		</data>
-		<key>Account.momd/Account 5.16.mom</key>
-		<data>
-		Fl/+PO8VWXhqfETkUv7msVw4XNU=
-		</data>
-		<key>Account.momd/Account 5.19.mom</key>
-		<data>
-		x7UZkcoIwqBkECUgtSzLhB9yUC8=
-		</data>
-		<key>Account.momd/Account 5.2.mom</key>
-		<data>
-		zXug8U11CEPnllkXrrOcZxG3a3w=
-		</data>
-		<key>Account.momd/Account 5.20.mom</key>
-		<data>
-		QW3b50y6dQGUxAGn80vCzQo9MIY=
-		</data>
-		<key>Account.momd/Account 5.21.mom</key>
-		<data>
-		SvJ+s0dLpNvnqyqWRplihzUIeyY=
-		</data>
-		<key>Account.momd/Account 5.3 (Report).mom</key>
-		<data>
-		F19woReFL0LOqq/DlKq8o+MYChE=
-		</data>
-		<key>Account.momd/Account 5.3.mom</key>
-		<data>
-		x4cHjmts4k44OsfDRYN9AOsPn2w=
-		</data>
-		<key>Account.momd/Account 5.32.mom</key>
-		<data>
-		/VOJjuipx7EsXqi6FS36CntKKy4=
-		</data>
-		<key>Account.momd/Account 5.4.mom</key>
-		<data>
-		oO68s19bMR79uu5Ik5IaJ+Z7NIs=
-		</data>
-		<key>Account.momd/Account 5.41.mom</key>
-		<data>
-		3pP9xwf9WsGr2sjcmYAgJu2o724=
-		</data>
-		<key>Account.momd/Account 5.42.mom</key>
-		<data>
-		CD5+ZVTeW7gtDW9M1KWIqx/plBk=
-		</data>
-		<key>Account.momd/Account 5.7.mom</key>
-		<data>
-		c+kDq02kA43Q9WnEJOrHzMsJL3w=
-		</data>
-		<key>Account.momd/Account 5.8.mom</key>
-		<data>
-		yumAW78I8pRdQMnAIzLTStOEs5Y=
-		</data>
-		<key>Account.momd/Account.mom</key>
-		<data>
-		IS9iP58u6yfM2e2j3SY4am3z6cg=
-		</data>
-		<key>Account.momd/SDK Account 3.0.3.1.mom</key>
-		<data>
-		gSRTPDy8fLeCpCuh+hY2YFI4nyE=
-		</data>
-		<key>Account.momd/SDK Account 3.0.3.1.omo</key>
-		<data>
-		sqvRJ9/KiOkuC9pEYGQzLSpHDJI=
-		</data>
-		<key>Account.momd/SDK Account 3.0.3.mom</key>
-		<data>
-		p6kjTpTdQaMxLlGCn4j3QTDuJCE=
-		</data>
-		<key>Account.momd/VersionInfo.plist</key>
-		<data>
-		/EYHXjPQBrXl1e8n3ZI2wN/UN0U=
-		</data>
 		<key>Assets.car</key>
 		<data>
-		b10LFMh9KD8Js3OR7O5W+D/WwEY=
-		</data>
-		<key>Headers/Attempt.h</key>
-		<data>
-		lj9GP4rikhjevKi3Xtd2gs02h/g=
-		</data>
-		<key>Headers/CachedDateFormatter.h</key>
-		<data>
-		+xyQLMHGpsL6WjzUd8FujfUwOEM=
-		</data>
-		<key>Headers/CardIssuer.h</key>
-		<data>
-		7Qt9EMBPWNiQMXWJS0HiK/qe0aU=
+		p7+cPWUiMOvcLQAhJaoF1Vw9ohw=
 		</data>
 		<key>Headers/CardReaderManager.h</key>
 		<data>
-		E/Bg/dMrWFXa73/J4xiyJS8vU34=
+		jYMDbrjgTgfiAS8ZTbiFgIXSvDU=
 		</data>
 		<key>Headers/CircleProgressView.h</key>
 		<data>
@@ -126,7 +22,7 @@
 		</data>
 		<key>Headers/DatecsReader.h</key>
 		<data>
-		GKfoSpFUZze3rZ987jipkIelWJM=
+		pI7SCMVZDsekDM/Js4/atLXJowg=
 		</data>
 		<key>Headers/DatecsReaderQueue+KeyExchange.h</key>
 		<data>
@@ -134,7 +30,7 @@
 		</data>
 		<key>Headers/DatecsReaderV2.h</key>
 		<data>
-		zcTGSeSvTXQ+UhxCy2KY1giko0Q=
+		i0b8DtcD6zgCTViOIqQdH6L+sgE=
 		</data>
 		<key>Headers/DatecsReaderV3.h</key>
 		<data>
@@ -144,61 +40,17 @@
 		<data>
 		DB5BMHjUu1EqRoWgA9bdnZ0STDs=
 		</data>
-		<key>Headers/GlobalNotificationManager.h</key>
-		<data>
-		SF9e4Jzltn4dDCRMyZnFKjMx/Z8=
-		</data>
-		<key>Headers/Herd.h</key>
-		<data>
-		dxTb09TbJUeTTxHMS5Nvm8+doC8=
-		</data>
-		<key>Headers/IZAccount+Properties.h</key>
-		<data>
-		+gwBzhoNt47nyixQSHz4PuJStY0=
-		</data>
-		<key>Headers/IZAccount.h</key>
-		<data>
-		tDdSfmHiVZI+01+On8fTwbE46fQ=
-		</data>
-		<key>Headers/IZAccountDatabaseManagerProtocol.h</key>
-		<data>
-		oE4ZiGOl1oKA/rsCRM66Qftq9Q4=
-		</data>
-		<key>Headers/IZAccountListManager.h</key>
-		<data>
-		rvQ+1JnRFpPeJ+61NyUofzcQ8Vw=
-		</data>
-		<key>Headers/IZAccountManagementService.h</key>
-		<data>
-		AIOC9d5T/yybz2125ZUu3Oi409A=
-		</data>
-		<key>Headers/IZAccountProtocol.h</key>
-		<data>
-		eeJi7QHdMjBtMdKsCqhPmY5/LdA=
-		</data>
-		<key>Headers/IZAppLifeCycleEvent.h</key>
-		<data>
-		XSzUr4sVvCwOKAnINKvnqS3XzUg=
-		</data>
-		<key>Headers/IZAudioPlayer.h</key>
-		<data>
-		9lpnAuE+ajlxsCDpBatv9H6PsF0=
-		</data>
 		<key>Headers/IZBatteryInfo.h</key>
 		<data>
 		g9pZjgvmXI7Myuomq/a9Sh4HHKk=
 		</data>
-		<key>Headers/IZCallbacker.h</key>
-		<data>
-		epiKsWWAbhxsqG39GrZdXdszDsU=
-		</data>
 		<key>Headers/IZCardPaymentConfiguration.h</key>
 		<data>
-		F4BJeDGOVBt5q3ZZHWTCvRVUkA4=
+		ceh2p7Kthdn5F/Si/Q9iELO1YfA=
 		</data>
 		<key>Headers/IZCardPaymentManager.h</key>
 		<data>
-		ubvi0BAOCQf2Xz/CJfQzg3aAmZE=
+		aOYGZU3b6xvixZyHX91lAtA630w=
 		</data>
 		<key>Headers/IZCardPaymentViewController.h</key>
 		<data>
@@ -206,7 +58,7 @@
 		</data>
 		<key>Headers/IZCardReader.h</key>
 		<data>
-		FNYeNwaKg8nXOe3JEmoz/fUjQrQ=
+		v691t6l0mXgHeI2rmSdSDKan/44=
 		</data>
 		<key>Headers/IZCardReaderDefines.h</key>
 		<data>
@@ -214,27 +66,31 @@
 		</data>
 		<key>Headers/IZCardReaderQueue+Operations.h</key>
 		<data>
-		VbM6QJ8vJQNkjxuNia7cME0uWiM=
+		oNwSGUFiAala1FsiQzHFolFMiUU=
 		</data>
 		<key>Headers/IZCaseMailComposerController.h</key>
 		<data>
 		Q8ooBD9wGHvGaTaiRo4ah20JLVc=
 		</data>
-		<key>Headers/IZCircularFileBuffer.h</key>
-		<data>
-		GpLHZdrrWzYaK+rXuEnm2XpQJvo=
-		</data>
 		<key>Headers/IZCommandGroup.h</key>
 		<data>
 		/YvAI+JNLZvQeclG3vkQnBWn3Qk=
+		</data>
+		<key>Headers/IZCoreBluetoothLinkError.h</key>
+		<data>
+		zvR0XWjUi5tAc3h2Za405+BYYH0=
 		</data>
 		<key>Headers/IZCoreBluetoothListener.h</key>
 		<data>
 		EPmKjR6AOcxsvOKgCi5NhWChfkE=
 		</data>
-		<key>Headers/IZCurrency.h</key>
+		<key>Headers/IZCoreBluetoothListenerError.h</key>
 		<data>
-		fwEzWsN3Zfg8035/6oorDDNurzE=
+		PaYBL4mN39MwkJaDkEUmZclYu7w=
+		</data>
+		<key>Headers/IZCryptoKey.h</key>
+		<data>
+		5rxj4m/s+kMAFZnNcSkcLvzv+Ds=
 		</data>
 		<key>Headers/IZDatecsReaderConfigurator.h</key>
 		<data>
@@ -248,137 +104,53 @@
 		<data>
 		UnGVPdpmysbKC8QYHyWeEdQwR+I=
 		</data>
-		<key>Headers/IZDisposable.h</key>
+		<key>Headers/IZEmvRequestHandler.h</key>
 		<data>
-		yLC1vNTaN/GdpxCcUOzi/RMCnx4=
+		eCXRuJhE7aflYVAHQxFE9zU05oE=
 		</data>
-		<key>Headers/IZDisposeBag.h</key>
+		<key>Headers/IZKeyPair.h</key>
 		<data>
-		G+XFMCBxX0JMMRkPew7MVU2g7ug=
-		</data>
-		<key>Headers/IZFuture+Utilities.h</key>
-		<data>
-		psJMBDvQLsX8TJE5dfVs+hvrhIs=
-		</data>
-		<key>Headers/IZFuture.h</key>
-		<data>
-		pDkHhz5kgB59oubdZaRI7MnIjDg=
-		</data>
-		<key>Headers/IZFutureQueue.h</key>
-		<data>
-		L4QsblXMDJa3uK7S6VtimepXw1g=
+		WNb6KrYXfeH7KAB5LaaDConpoFE=
 		</data>
 		<key>Headers/IZLabel.h</key>
 		<data>
 		U/xF16i/jqEE8yVyB3Gmm3qsJjg=
 		</data>
-		<key>Headers/IZLocalizationDataSource.h</key>
-		<data>
-		lNPuLM/jlgPRCvMw3jxULGq7lmM=
-		</data>
-		<key>Headers/IZLocalizationExtensions.h</key>
-		<data>
-		rNhsfBC9qktYGUIia+m2vS3bSto=
-		</data>
-		<key>Headers/IZLocalizationManager.h</key>
-		<data>
-		ccwSGfHqlnvtDd+1Ijj98BB5cCI=
-		</data>
-		<key>Headers/IZLocationManager.h</key>
-		<data>
-		nSubDaydtfVkq3RlBHT3DjW31Mw=
-		</data>
-		<key>Headers/IZLogoutService.h</key>
-		<data>
-		vlBLp0wX2ySneyZ4oY8hbmxxvzA=
-		</data>
-		<key>Headers/IZMagnesSDK.h</key>
-		<data>
-		6l8HVcbbnMmhv0oQlMolOyDmyFs=
-		</data>
-		<key>Headers/IZMultipartPart.h</key>
-		<data>
-		UtqT5IjipRBG4ywWYzZi9ObpJCs=
-		</data>
-		<key>Headers/IZMutableURLRequest+Zettle.h</key>
-		<data>
-		o13iJLXOrfEyn6+OClL/zQdKKok=
-		</data>
-		<key>Headers/IZMutableURLRequest.h</key>
-		<data>
-		TxOdHjE/4B4nn3Vcq4SLTo6IzCs=
-		</data>
-		<key>Headers/IZNetworkContext.h</key>
-		<data>
-		D05WO3FjEBIxTfo8Zi8XOdLUHhc=
-		</data>
-		<key>Headers/IZNetworkResponse+Logging.h</key>
-		<data>
-		/iG+zAX5df/aBuuxqx7YKrmrrEA=
-		</data>
-		<key>Headers/IZNetworkResponse.h</key>
-		<data>
-		Ao4xhr3uqK9OX8uU91aQweon8m8=
-		</data>
-		<key>Headers/IZOAuthTokenScope.h</key>
-		<data>
-		g4WoWRucR2I1VtKv6nGH4tsA2LI=
-		</data>
-		<key>Headers/IZPair.h</key>
-		<data>
-		BolYDbyxkfGLTfOzRadePlwidz0=
-		</data>
 		<key>Headers/IZPairedDevice.h</key>
 		<data>
-		YVue17a4TTr7tZ9RVtFejjhVAL8=
+		y/Gnel0UuNN7p4gv/CJ1nUleh4w=
 		</data>
 		<key>Headers/IZPairingChallenge.h</key>
 		<data>
 		GsKgTPFZ4o3RYHfqhHta28b4Ado=
 		</data>
-		<key>Headers/IZPaymentInfoService.h</key>
-		<data>
-		eqqBoH6I7pDxlnsgl8sDLe3QqDg=
-		</data>
 		<key>Headers/IZPeripheralLink.h</key>
 		<data>
 		FExCscgkezZlZhMzNLwT0C6VTZ0=
 		</data>
-		<key>Headers/IZReachability.h</key>
+		<key>Headers/IZReaderConfigurationStateProvider.h</key>
 		<data>
-		WgZLZX4VuZAxM2SSHeTlVFjX+ew=
+		wLKXFympiem+gkXi2JB83vAN8oQ=
 		</data>
 		<key>Headers/IZReaderNetworkContext.h</key>
 		<data>
-		rSwJJJvYpb9w8ByCSVjbOFBNsdc=
+		59mMTx33p1JlrLJ+H8IOA/iUD7o=
 		</data>
 		<key>Headers/IZReaderUpdate.h</key>
 		<data>
 		dYVm2FItmfS23jNz+fZ5Zin3gL0=
 		</data>
+		<key>Headers/IZReaderUpdateDevice.h</key>
+		<data>
+		3PfXMj3qRgFgnbNCzOSTkO2uJYY=
+		</data>
 		<key>Headers/IZReaderUpdateState.h</key>
 		<data>
-		tBXNpjmZxMGvfvnS82erJaKGoAE=
-		</data>
-		<key>Headers/IZRefundManager.h</key>
-		<data>
-		H7KXBUyECcjTR2tC/PgjhKwj4yg=
-		</data>
-		<key>Headers/IZSignal.h</key>
-		<data>
-		DP0uJ85YPeQCfetea/+lvNryzQk=
+		pXB/aljFMK1k62ygVHeM2hcnuhw=
 		</data>
 		<key>Headers/IZTLV.h</key>
 		<data>
-		LvfOAkEoB/iW5Zj87RKbz+YRnp8=
-		</data>
-		<key>Headers/IZTippingType.h</key>
-		<data>
-		oP5IsV/EhtGm5Ho1rs+KiKaw3AM=
-		</data>
-		<key>Headers/IZTokenManager.h</key>
-		<data>
-		9xLH94x1lriyOrPDkqb1YQbqdlo=
+		iD9aTC8nlj2bMNefIJJDNKTTcM8=
 		</data>
 		<key>Headers/IZWebViewController.h</key>
 		<data>
@@ -388,29 +160,9 @@
 		<data>
 		R5uHK5+ruGaidxzwqmv/XFpDYEg=
 		</data>
-		<key>Headers/IZettleHerd.h</key>
-		<data>
-		PEZb7lutqmsLD0tZn0yWdG1li84=
-		</data>
-		<key>Headers/IZettleNetworkContext.h</key>
-		<data>
-		AbJJfNfeb6lqeGpanlU2I615Lh0=
-		</data>
-		<key>Headers/IZettleOAuthToken.h</key>
-		<data>
-		amp89Mv/DWqXcsgS81L4d4M25Pk=
-		</data>
-		<key>Headers/IZettleTranslationsDataSource.h</key>
-		<data>
-		pzjexpoKeFbQEG5pxjjIM8vUltE=
-		</data>
 		<key>Headers/LocalizedViewController.h</key>
 		<data>
 		cMHJdUPHe9GRlS7Jnx5gzIfsg9o=
-		</data>
-		<key>Headers/Log.h</key>
-		<data>
-		ag5a00V0bPPMSJkMuxFfJVYN1vI=
 		</data>
 		<key>Headers/NSBundle+iZettlePayments.h</key>
 		<data>
@@ -418,15 +170,11 @@
 		</data>
 		<key>Headers/NSData+Datecs.h</key>
 		<data>
-		OcvpjeP6M4tFs3n39MC2hPPQ+XY=
+		WF8mkcrSB+nUnvB+cHZFzHBVjlo=
 		</data>
 		<key>Headers/NSData+DatecsCommands.h</key>
 		<data>
-		TgYZRCvB7oF2HfXA1KJPibSa+7g=
-		</data>
-		<key>Headers/NSData+Encryption.h</key>
-		<data>
-		fbEfSMYfoQ1Q/JHkTJSUAqXwPik=
+		ww/zlTSFwWl0oQ41tjDO+YsZMi4=
 		</data>
 		<key>Headers/NSData+IZCronePacket.h</key>
 		<data>
@@ -440,69 +188,9 @@
 		<data>
 		pcTSfM9xu7eJ+JOl6hk6aBW+sTo=
 		</data>
-		<key>Headers/NSDateFormatter+Utilities.h</key>
-		<data>
-		i7PdGr6axUJLmpr7tJVQIIG5CEs=
-		</data>
-		<key>Headers/NSDecimalNumber+Amount.h</key>
-		<data>
-		PR7ICD9pMZ94a2xAXVO1uXUbvoU=
-		</data>
-		<key>Headers/NSDecimalNumber+SharedUtilities.h</key>
-		<data>
-		ufZA/zsMJvh+tv3AaWNR9GCb+3E=
-		</data>
-		<key>Headers/NSDictionary+Utilities.h</key>
-		<data>
-		3M3omtR882ze/8lCSj+NgOnSONM=
-		</data>
-		<key>Headers/NSError+IZErrorSwiftAccessible.h</key>
-		<data>
-		R1HJyKMAn8w3iv/mnw4gZSfWlM4=
-		</data>
-		<key>Headers/NSError+PaymentsSDK.h</key>
-		<data>
-		afwEGun7SQ9YiEczAver4e1noKk=
-		</data>
-		<key>Headers/NSError+SwiftAccesible.h</key>
-		<data>
-		pU3XY6TbEeUoqp2D/htWef2+VQI=
-		</data>
-		<key>Headers/NSError+Utilities.h</key>
-		<data>
-		SNkI9z1xpR8zxL0ZzqNSv9Ere9M=
-		</data>
-		<key>Headers/NSError+iZettleRequests.h</key>
-		<data>
-		KPJp9YIaFmpi9z7mLD26K19pZ/8=
-		</data>
-		<key>Headers/NSMutableAttributedString+Htmlify.h</key>
-		<data>
-		XxAmPF/0iUBYauiRrs2Hq3jUD3I=
-		</data>
-		<key>Headers/NSNotificationCenter+IZSignal.h</key>
-		<data>
-		56sedpgh7/8MP+lcESrHWST5i68=
-		</data>
 		<key>Headers/NSObject+KVOHelper.h</key>
 		<data>
 		VmmkPPSQ8+JKQ/7ZQUIJaszg3hE=
-		</data>
-		<key>Headers/NSString+IZSDKUtilities.h</key>
-		<data>
-		ugKjvXc7k0ASZimNRb7G0OvPan4=
-		</data>
-		<key>Headers/NSString+IZUtilities.h</key>
-		<data>
-		VBYVKUL+/PL1wm0P2Yy46XXpszY=
-		</data>
-		<key>Headers/NSURL+ProductionURL.h</key>
-		<data>
-		YG17PRQziuBmfRQg2Q4rWJn5Zk0=
-		</data>
-		<key>Headers/NSURLSessionConfiguration+Zettle.h</key>
-		<data>
-		6Gm6Ju9eUTjuENfNioduweopb+U=
 		</data>
 		<key>Headers/OverlayNotificationView.h</key>
 		<data>
@@ -512,53 +200,13 @@
 		<data>
 		hQwhG5lhqNbqa8tRjF8323uX7jc=
 		</data>
-		<key>Headers/Payment.h</key>
-		<data>
-		sJxmXqJNQh+zTNakkts7x68GyEU=
-		</data>
 		<key>Headers/PresentCardViewController.h</key>
 		<data>
 		UCEqMprtg/vNJw3ME9ZqoiE1WkQ=
 		</data>
-		<key>Headers/ReaderModel.h</key>
-		<data>
-		5CZ3Ypwz7WngfSULg7nrAtqvixA=
-		</data>
-		<key>Headers/SessionManager+Additions.h</key>
-		<data>
-		9djszMFDLS7nJ/rz+mIybPa6Rok=
-		</data>
-		<key>Headers/UIApplication+Utilitites.h</key>
-		<data>
-		UwoWonF1E4mLT7wV123hspDkbPo=
-		</data>
-		<key>Headers/UIColor+Utilities.h</key>
-		<data>
-		cu+uggZKSR92kt0UwCosEBao084=
-		</data>
-		<key>Headers/UIDevice+SharedUtilities.h</key>
-		<data>
-		fYh/51PpcKL3D3xeyE/VWR2osZo=
-		</data>
-		<key>Headers/UIImage+Resize.h</key>
-		<data>
-		op5Rl94CF9dHoo1FZjM/ql5CJw0=
-		</data>
 		<key>Headers/UIImage+SharedGenerate.h</key>
 		<data>
 		wQi6j9Jlg61vfheqA5rZACZfCqw=
-		</data>
-		<key>Headers/UILayoutGuide+IZAutoLayout.h</key>
-		<data>
-		9jLEA7vbFykJGg0ZKA2m/JwQwbI=
-		</data>
-		<key>Headers/UIView+IZAutoLayout.h</key>
-		<data>
-		UJkZk7RRO1ND7bROOeCFVgUOfbc=
-		</data>
-		<key>Headers/UIView+Utilities.h</key>
-		<data>
-		G7PA64Ft+4BYnRyG7EtSX/MYnWo=
 		</data>
 		<key>Headers/UIViewController+ModalSdkFlow.h</key>
 		<data>
@@ -566,23 +214,23 @@
 		</data>
 		<key>Headers/iZettlePayments+Internal.h</key>
 		<data>
-		jphvW03N5EF+GjgC4xzOTiTk6Tc=
+		nqevkg3rLWTzxNdDBQKrNLVoKH4=
 		</data>
 		<key>Headers/iZettlePayments-Swift.h</key>
 		<data>
-		K+0MGJ8UgUHbwRsEKr4IwsVJieE=
+		8lzsJFC3VxA7/jlTubT/qITCf5g=
 		</data>
 		<key>Headers/iZettlePayments.h</key>
 		<data>
-		naYfO8PEuWG9/P9apqgMsXgeQVI=
+		EYd5a8ZV/yly7KEbDK2DhtDc8R8=
+		</data>
+		<key>Headers/iZettleTransport+BLESpecification.h</key>
+		<data>
+		KfinUW524MrXU6r6iXsOVGmnGZM=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ej3ZhA5/slMLSPfUIg5abdk0/Gc=
-		</data>
-		<key>Issuers.plist</key>
-		<data>
-		iutCZbisHC89XBQnkt8SiJic4FY=
+		TDABKI+vJ9LCg2e+SnviyXKsGQI=
 		</data>
 		<key>Loader.json</key>
 		<data>
@@ -594,47 +242,47 @@
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		h0QBncC2NWWOM0PUIpxUe7+0zVs=
+		OT8jMIdXPSIqi6hTnXcpbOzD5jM=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ODIcWvWopXsr5NCkFVGseXJ4pmI=
+		acDvDmt38z51pfEk4Z2QyjXL0gY=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		0T8svhDH/nxHM+o1LFrpID0DVuU=
+		OxfrvCfVsFq/DBSJ3R+caF/ETwE=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		ODIcWvWopXsr5NCkFVGseXJ4pmI=
+		acDvDmt38z51pfEk4Z2QyjXL0gY=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SLTFQg+nOse81niAUP8TH3oC95w=
+		hhMnXmbTYWd8sk4Rt9RNpWYPME0=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		h0QBncC2NWWOM0PUIpxUe7+0zVs=
+		OT8jMIdXPSIqi6hTnXcpbOzD5jM=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		rnjumll/irJ1bAiVD4cXT+IdapQ=
+		GQSE7ZcwIDlyvdI/lyeJNB+R9ZY=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		DfJlE53wx0OouQajmrC0YNXQx3M=
+		hC8KTsmqDzhv3GrHuO/QSwvOcdU=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		rnjumll/irJ1bAiVD4cXT+IdapQ=
+		GQSE7ZcwIDlyvdI/lyeJNB+R9ZY=
 		</data>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hMMaNFYs7KgtAgSJsesaz/Lji1g=
+		Tyu+pUsom0m9lSJEG4K3aKNbFDE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		520LrJUiMogoKWYpPo3J5EaRH9c=
+		magL9RwvAaJosEVjRKceDuUdYjc=
 		</data>
 		<key>PayPalOpen-Bold.otf</key>
 		<data>
@@ -656,9 +304,9 @@
 		<data>
 		smxphx8eztTZFHVtFhr2leDHqLU=
 		</data>
-		<key>PrivateHeaders/IZKeychain.h</key>
+		<key>PrivateHeaders/IZPairedDeviceStore.h</key>
 		<data>
-		jTPOOVsz+XuL9FrsSu6JTNW10YQ=
+		W5h426tswYtPzmU8vIpCdJ1DYvg=
 		</data>
 		<key>PrivateHeaders/IZSupportArticleWebViewController.h</key>
 		<data>
@@ -708,33 +356,13 @@
 		<data>
 		h1hjwqgh+QquokoynbMFg6lr3mQ=
 		</data>
-		<key>__README__.md</key>
-		<data>
-		kjYTo+OckC0mlVJI9GYrp74PHhA=
-		</data>
 		<key>acknowledgements.html</key>
 		<data>
 		rFmFmT3walUMNhP9QzCn0apBFZs=
 		</data>
-		<key>beep-alert.aif</key>
-		<data>
-		hAREfZK2DYidIHYJNLV+Gxy2vuk=
-		</data>
-		<key>beep-contactless.aif</key>
-		<data>
-		ugJGl7IV3Lcs2NakbtoY2EI7vpY=
-		</data>
-		<key>beep.aif</key>
-		<data>
-		xZ5wTdkiKj4zK3/dawBovVA3QSo=
-		</data>
 		<key>empty_state_1.svg</key>
 		<data>
 		aaj/l+G+oTr6vdyz61FwzSSyuOg=
-		</data>
-		<key>fail.aif</key>
-		<data>
-		JEkgOsJwABtca8raw0OUyuv6hmY=
 		</data>
 		<key>firmware.bin</key>
 		<data>
@@ -760,70 +388,6 @@
 		<data>
 		kX/CNKxJ4i8tHR6yLT8wFN/605c=
 		</data>
-		<key>localized/i18n.da-DK.json</key>
-		<data>
-		uymiE5td7bqyNhyLPyawiGCNnz0=
-		</data>
-		<key>localized/i18n.de-DE.json</key>
-		<data>
-		WAB2PaqgC9vAObWU0sXBoCd1SlA=
-		</data>
-		<key>localized/i18n.en-GB.json</key>
-		<data>
-		KxzQV8Vu7gJifdae1AdvPn36+w4=
-		</data>
-		<key>localized/i18n.en-US.json</key>
-		<data>
-		Vm+9s1xoJ/+bd6fPPqfSxc9qm4I=
-		</data>
-		<key>localized/i18n.es-ES.json</key>
-		<data>
-		Kv8u2UrDfSxoVk4qP9a2iM6+br8=
-		</data>
-		<key>localized/i18n.es-MX.json</key>
-		<data>
-		2OLkbX4LGGFVzC/1qmOO6fqqD0s=
-		</data>
-		<key>localized/i18n.es-US.json</key>
-		<data>
-		8h/kF3RIJobuic2kyeGpduSjb0s=
-		</data>
-		<key>localized/i18n.fi-FI.json</key>
-		<data>
-		UBt1A1n6GHU6lleOnN3iYU8sWA4=
-		</data>
-		<key>localized/i18n.fr-FR.json</key>
-		<data>
-		hL52evGMKOzLSp2fpWe5UHiP3B4=
-		</data>
-		<key>localized/i18n.it-IT.json</key>
-		<data>
-		J7GkJ6XfWbizWc4fxdTW21deiog=
-		</data>
-		<key>localized/i18n.nb-NO.json</key>
-		<data>
-		Tjn2wDwBYGy7Sn/VQuGuwhGJSPc=
-		</data>
-		<key>localized/i18n.nl-NL.json</key>
-		<data>
-		vAwsEAqCLV01KoG8ruZ67bkLM7M=
-		</data>
-		<key>localized/i18n.pt-BR.json</key>
-		<data>
-		Ge6StQdYtMJyDC93OVHZGlSrO7c=
-		</data>
-		<key>localized/i18n.sv-FI.json</key>
-		<data>
-		lAUiDIuZjoQhlpPjJfMsb3Im/Ac=
-		</data>
-		<key>localized/i18n.sv-SE.json</key>
-		<data>
-		eX0/Zmqn9zvDwU0BYIldQQa+dcg=
-		</data>
-		<key>localized/locales.plist</key>
-		<data>
-		H9vWkx80ZUxwiW3NxW0HZtDduV0=
-		</data>
 		<key>money_hand.svg</key>
 		<data>
 		pjL4C8R1CfT2vC0jlhjBDBJ45/o=
@@ -832,219 +396,21 @@
 		<data>
 		KJlH4JxZtsH+wRKICoZ6CBTu0BQ=
 		</data>
-		<key>translation_verifications.json</key>
-		<data>
-		9N1zP1zBNANZXmQVw2Pelw070Is=
-		</data>
-		<key>translations.json</key>
-		<data>
-		ezNGNgeJEP0TpeiHLYmmdaVdgKs=
-		</data>
-		<key>ttp_payment_done.aif</key>
-		<data>
-		QU4MTf8W/FiVHN2hV2OQPYtNirw=
-		</data>
-		<key>ttp_payment_failed.aif</key>
-		<data>
-		7hEYHcyEeLHzX9fTfuk4C6kD4as=
-		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>Account.momd/Account (history).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MSWk4eCEuQvaeZntpCM2cGK1H77igC7cQs3qOmMZJ4c=
-			</data>
-		</dict>
-		<key>Account.momd/Account (new config).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			4uZsmedYQM43YQeoyHpEklUIYCTGlSrPx0Ro8TrTLmw=
-			</data>
-		</dict>
-		<key>Account.momd/Account (new product library).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oMU5/0WVRUr1f52bvf6c1TCHttAzkQj9Ucw+JMaheY4=
-			</data>
-		</dict>
-		<key>Account.momd/Account 4.10 (cash register).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qAMYWwFmr4goWE8oY0u0MEwljSYpSblrrVo3iPkk1ZI=
-			</data>
-		</dict>
-		<key>Account.momd/Account 4.11 (inventory).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			lHAIUeXa7RK/WRhRIlBbs9YeQ4h3K6azomGrEBEAyoo=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.16.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wyB3BVPKeKOTzlxXUDl6g8LHs602m+QXWXlSmHovHzo=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.19.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EDv1du/OjRS4BmMFmFGpgKYqpXbW0oAGHV1cBXQ2iPg=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.2.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0qGZ45tjMhZrQ1cq8/N/ewgGxBNh5mK6hCuuTEPV9Xg=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.20.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			V4W7MZdQZgiqlcu2xOP9SjCgwvhyJvkpchYGb9ba8zg=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.21.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			rj9X/ENwK7S06v7331ZDb8scEvJwG0StRrzeQCqy0bE=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.3 (Report).mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			+LwDd4tM4P5x9GSHILri1lId/aH/W7INF0ylq+WVmxQ=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			PBrBLy3tdshb2oB+Fqj0B4tEZreyCS1VXCVFPW0QNAQ=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.32.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hLeIDFQ61D6xNVnJ5qrKLXDHj4hjUCiKqVfJigCXbPg=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.4.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			d+z1l2yimT2+e76BeeW558WR3MLw3hEG21kZ3mojP5o=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.41.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mtHPmGOPjePhxmJeM3wkklSXnNkFtp68dNYcv8+a2io=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.42.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NaNgCd04q+7RruSvQWGVQJVt5EVowjJk0Hr6cItNDgQ=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.7.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VZu6k/pUxinIOaOYEcsUtBCI3F9atwoMt+0ET7E/fmA=
-			</data>
-		</dict>
-		<key>Account.momd/Account 5.8.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QX4jvliB/zfVQWTqFecqZU49ivf43PtmAjMWnhJ2xQs=
-			</data>
-		</dict>
-		<key>Account.momd/Account.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			KVfx/gqmlNGRB5amDIlWGw+0G89HtfMZRt7n/ifpyxs=
-			</data>
-		</dict>
-		<key>Account.momd/SDK Account 3.0.3.1.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mdj7YMPPqrA3zmXculojukexfBCoicAQ0Uzpg98/7gM=
-			</data>
-		</dict>
-		<key>Account.momd/SDK Account 3.0.3.1.omo</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SX3Sjk/8C0teDFAxomgjRFG9OLKKyQcmmrlXXNYbklo=
-			</data>
-		</dict>
-		<key>Account.momd/SDK Account 3.0.3.mom</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NDet59ynOd9dcI1h2pVGCfE3osW53g/a+vPRFa1hDqI=
-			</data>
-		</dict>
-		<key>Account.momd/VersionInfo.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UifPJ0BAFRQoyuHV8e9GRF7akzOZCfTmj6Hy2YUomIc=
-			</data>
-		</dict>
 		<key>Assets.car</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lg3W00CrOuzoHfh0a+cMBV0pooPAOd8CjcDfDyw6n8E=
-			</data>
-		</dict>
-		<key>Headers/Attempt.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Pdsi1tI8c8SpdGX9qCY5QCP4jJFWYaoCWfIvhN4UggA=
-			</data>
-		</dict>
-		<key>Headers/CachedDateFormatter.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			iMF2lvzrIi2wi6ElVpekgp7epemvU4ing6jIqVB7Bz4=
-			</data>
-		</dict>
-		<key>Headers/CardIssuer.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			u3PSt6GnIqgRUnjqozjYCLgMpmgWu/fH0nmJVtsQnkY=
+			HrcikSduKU1wK6QipgF1a3XiucEmBIVRJMxt+HfzeJ8=
 			</data>
 		</dict>
 		<key>Headers/CardReaderManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lcOoYoJ8WMgxd2mTOmhjb+uZ27110trPe16h9/Ni/Hc=
+			r049rDOd4+ocu4StswBTvVr44na8y8+d9MeQJdYlKtw=
 			</data>
 		</dict>
 		<key>Headers/CircleProgressView.h</key>
@@ -1065,7 +431,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZYkFHvMn9MbutjFRjLfQ1OUpz8tn9hotqY5enNa57IM=
+			WgIHP+Ljz+rps2QPxDUInqNGeCnbpAsFYdwUZLNAcf4=
 			</data>
 		</dict>
 		<key>Headers/DatecsReaderQueue+KeyExchange.h</key>
@@ -1079,7 +445,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			D6oS04hfhQ0KfvjeV17k9ldb7y3EzLg3cMJO6OmStXU=
+			Xi5ubdEKlfeL8qIeusRBtSbcS+kT5vVcZ8YVZW7Vxxg=
 			</data>
 		</dict>
 		<key>Headers/DatecsReaderV3.h</key>
@@ -1096,76 +462,6 @@
 			zxEhyAvwdh/8KwnGNNmxDipbW+djs4rUT8AGGvtjBvQ=
 			</data>
 		</dict>
-		<key>Headers/GlobalNotificationManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			JY/8fjNbIsj+6AZWJX1TDy1YCF4s18cCJrj+PZqkH1o=
-			</data>
-		</dict>
-		<key>Headers/Herd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			I24u1wazr+7/YgjjIPH9kENQh6Bli9AHu6ohF6074zU=
-			</data>
-		</dict>
-		<key>Headers/IZAccount+Properties.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			okFXHS3k/HAnEd0Y7ciB8fdMfFQL3fguabVpLJoIWd4=
-			</data>
-		</dict>
-		<key>Headers/IZAccount.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			axWwftyEBnSbKAhhxaklRh4hAcy77bEsA21fjJZV10Q=
-			</data>
-		</dict>
-		<key>Headers/IZAccountDatabaseManagerProtocol.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EwaQ5LMso+VRBNqGeyj1ydQ3dw0yAv+MEvH9250SfLY=
-			</data>
-		</dict>
-		<key>Headers/IZAccountListManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ozclyka23YBcDG3O80P2LxRTZly7VmC45W7SvapV4f4=
-			</data>
-		</dict>
-		<key>Headers/IZAccountManagementService.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wF08YnKzafM5kUl3kt5/IUuSB8W+1KiPw1vm6Vce0oY=
-			</data>
-		</dict>
-		<key>Headers/IZAccountProtocol.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			8zczdgUPTH2iXGGfBv3YtHUZ+KNTVC+kuqoO94Lcu2s=
-			</data>
-		</dict>
-		<key>Headers/IZAppLifeCycleEvent.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			xzh+WIsR8shLdlgYrSxkrTfSlshCxezN5i9vcn0Z4+c=
-			</data>
-		</dict>
-		<key>Headers/IZAudioPlayer.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			s7cMo4CnyYwlm70nUfNQ7JIz2qTHbhpHU/NqU3ZF9b0=
-			</data>
-		</dict>
 		<key>Headers/IZBatteryInfo.h</key>
 		<dict>
 			<key>hash2</key>
@@ -1173,25 +469,18 @@
 			3l2YxF2/aukqb1VtAPPnmJFhk1mNMGxMsMIBuPjzfsE=
 			</data>
 		</dict>
-		<key>Headers/IZCallbacker.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			tRPMeqVMxHt4Ym3kVXlqR2VBIp8JFh0xPVxYtfBN4qs=
-			</data>
-		</dict>
 		<key>Headers/IZCardPaymentConfiguration.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IYwA6MH6oRxjLzkb0IyoS0EqnPdI0xHmjTDFPNY/5d8=
+			uR5SE77Ti4vrgys4ERGnrM69KOVyrfxYZ8EqA5fN2uQ=
 			</data>
 		</dict>
 		<key>Headers/IZCardPaymentManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l/8lgaS/4tNMcMoSGmQgFPvmFdZThB18ovOCYGe6xZc=
+			BCk5U4zzKe5svRQTw9Vr8reuGxQawDzc+k8e1irLQQU=
 			</data>
 		</dict>
 		<key>Headers/IZCardPaymentViewController.h</key>
@@ -1205,7 +494,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1yC3E7evES1WWW9VQS6yqrtlkaN7zRL60WGoksJE2K0=
+			L4TqaxPkG6BqmJn8zwOqRcf8oHaaqCA7zgQwJsLwTBE=
 			</data>
 		</dict>
 		<key>Headers/IZCardReaderDefines.h</key>
@@ -1219,7 +508,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XHC1why8k62HNKse8BQ9qLpxybDUymkzZUqR66VS5Qo=
+			WzyrFKSF6z9S6RCXeCIVJ1hKc4BhweM0CZaDUu98FZY=
 			</data>
 		</dict>
 		<key>Headers/IZCaseMailComposerController.h</key>
@@ -1229,18 +518,18 @@
 			lUADbMqBWE6K/YKYEuMZ2/zqU8p3+JuDHsyTTbW3c8E=
 			</data>
 		</dict>
-		<key>Headers/IZCircularFileBuffer.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Lz6HqjFMdTW/JlWk5nrdIaG3HtiXHJ1nQAybt0Bckms=
-			</data>
-		</dict>
 		<key>Headers/IZCommandGroup.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			VFlu+Fwk5h4ct2q9o0sQ+H6KxX6iXbKZ93cExD9IOH0=
+			</data>
+		</dict>
+		<key>Headers/IZCoreBluetoothLinkError.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			5sPvRhf9IalDtSuETEWAu2NmTOek27FpIKj6D7aZVHE=
 			</data>
 		</dict>
 		<key>Headers/IZCoreBluetoothListener.h</key>
@@ -1250,11 +539,18 @@
 			c/g9aEflxugYoSS8quouRTVvnfFaHIrsUTJRlFEUSto=
 			</data>
 		</dict>
-		<key>Headers/IZCurrency.h</key>
+		<key>Headers/IZCoreBluetoothListenerError.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			eu2CWZRPZ5zrYTMoSv/KVgQqlIw9uz5zkah+xosObGU=
+			bAd2UNSva9ZZ79o8GMtmQyYNyIh/ehjiQ1hOGUdjMyk=
+			</data>
+		</dict>
+		<key>Headers/IZCryptoKey.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lAWNqU7HRyL9sjjs5C7iuypzFJNgisn6rZAj+NsvUGU=
 			</data>
 		</dict>
 		<key>Headers/IZDatecsReaderConfigurator.h</key>
@@ -1278,39 +574,18 @@
 			Q0BDchEGlwlL6GsV3Lv2c7HYfXgtX46Hcwt6Q9/0wQA=
 			</data>
 		</dict>
-		<key>Headers/IZDisposable.h</key>
+		<key>Headers/IZEmvRequestHandler.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v+y6rk+W1VNJZlfjNwhRlqaql8Qd6NuICJ7jF4C6u78=
+			YsoNisgyhdWwXlLx70Ch99t5HMvhL6pA/6GRDc9CMAk=
 			</data>
 		</dict>
-		<key>Headers/IZDisposeBag.h</key>
+		<key>Headers/IZKeyPair.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gamKqqtt2zjig4D3X03llfioH++9oYzdWG4HzLb5s9k=
-			</data>
-		</dict>
-		<key>Headers/IZFuture+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			HH3lYIGw40cEOExqM4DvmgvT3+0/Ekmzbbx8b8OHqVA=
-			</data>
-		</dict>
-		<key>Headers/IZFuture.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			BYS0ICHDELhsXVmu5SQ0uE2En8+zKjKdD5QAc6S9/tQ=
-			</data>
-		</dict>
-		<key>Headers/IZFutureQueue.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			P3++3zyCxsUHvPZ3NITDt/hqmZuJOGtQOpoB18nHBfM=
+			LnRwKlXaRngXtTSRG0P1E7LL9SJQVmJZF4Hw/NG55hk=
 			</data>
 		</dict>
 		<key>Headers/IZLabel.h</key>
@@ -1320,109 +595,11 @@
 			WeqeWUgT46lxUUgvt8017QulIAw9XudNPMhD/jnMAX0=
 			</data>
 		</dict>
-		<key>Headers/IZLocalizationDataSource.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0B5tsI+H+LhABzT1oD6//H/eURxNnoeC4ciECxZK9uA=
-			</data>
-		</dict>
-		<key>Headers/IZLocalizationExtensions.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NR5QGhH1Stozx5WlnlDWyvhKPAVFb48iE3e6gtoP2IQ=
-			</data>
-		</dict>
-		<key>Headers/IZLocalizationManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UqQrJde59byyxxsqJsFnS/AoSrwGnTv891mcD5otkGc=
-			</data>
-		</dict>
-		<key>Headers/IZLocationManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SAVYyTYg3ae9fZXN/kMHQoNrMHfu5yWpyA2WpAkj3J8=
-			</data>
-		</dict>
-		<key>Headers/IZLogoutService.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			PapihDRI7qGbw+DaCqgu+CRquNa7JPs7YR3IXBavYRU=
-			</data>
-		</dict>
-		<key>Headers/IZMagnesSDK.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MIxq1pHPPFYy/Eb5kwjtKXO/7Lth9ES+3j7+6uLVzQI=
-			</data>
-		</dict>
-		<key>Headers/IZMultipartPart.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			qvKzOxO1m8hVg0CXmmhoI8j02kfve/HSR+zmgg/nRQ8=
-			</data>
-		</dict>
-		<key>Headers/IZMutableURLRequest+Zettle.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			pttFn7kMIIJYJxO4/WXBk69Bk2iwmpKXYulId8ATvj4=
-			</data>
-		</dict>
-		<key>Headers/IZMutableURLRequest.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hQ76wE36e+L/w4n3Ap/q2Hg6ZlRbwwFb1hxEEbiRFvg=
-			</data>
-		</dict>
-		<key>Headers/IZNetworkContext.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			5jb4h2pH2cI+X4kOSjtue7+NjIA41FD7CBwaz88JVNw=
-			</data>
-		</dict>
-		<key>Headers/IZNetworkResponse+Logging.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			yGBOXJpSW/0/J4Q8CkwBN6ckGdtGn8UOC240Gea4qY4=
-			</data>
-		</dict>
-		<key>Headers/IZNetworkResponse.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			kIn3jCngSyQ2vyifYhjs08TfdO1pxT0auIm4JCo3mwM=
-			</data>
-		</dict>
-		<key>Headers/IZOAuthTokenScope.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ukztreUMo3JtGWdCJnwASU1k/tiK9hY8w8Fg8Gq4fOo=
-			</data>
-		</dict>
-		<key>Headers/IZPair.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			wquJhZybpsCXHNavefDaikqOjHMWmYbhMll/eb3iVb4=
-			</data>
-		</dict>
 		<key>Headers/IZPairedDevice.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			p6BafaKVBDCmJYrPhzsoOckGY+gfn4YlcKvWfF/SRBw=
+			VhewglambPh+q1zdP2cIPsM8KgfRn4MyKrdK39fgm0c=
 			</data>
 		</dict>
 		<key>Headers/IZPairingChallenge.h</key>
@@ -1432,13 +609,6 @@
 			3KXjaqLiKiD9aYQ18d6qKt3RqMuh2Q9oA09mOqltc44=
 			</data>
 		</dict>
-		<key>Headers/IZPaymentInfoService.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			R7fdO29IKsMz1M4gncU9YUg8A+pQw6TdxGzkPep2trE=
-			</data>
-		</dict>
 		<key>Headers/IZPeripheralLink.h</key>
 		<dict>
 			<key>hash2</key>
@@ -1446,18 +616,18 @@
 			18ReOjSx9Rh1D0EGFMUav+7yoibKWcjMti5TfCRdJCw=
 			</data>
 		</dict>
-		<key>Headers/IZReachability.h</key>
+		<key>Headers/IZReaderConfigurationStateProvider.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/LjG2A/blrq0ac7ynnvVA9fVvPmOhMuq3pC1VznHSW4=
+			bUlflSnUZrYXbefmjQfDlY0vaZ/A2imySIaXW7vXh7w=
 			</data>
 		</dict>
 		<key>Headers/IZReaderNetworkContext.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ENlPlddOfwLxsqPmW4cJYGnxglRShJxe1RqBLMb04fo=
+			sfH+Pj0weX5SWYJO9L6njnubzGvXgP6psYM/7EziYx4=
 			</data>
 		</dict>
 		<key>Headers/IZReaderUpdate.h</key>
@@ -1467,46 +637,25 @@
 			vHxCP569pAGKeXXEavu89Y3tOIqL0Al2i87FOlH7c6M=
 			</data>
 		</dict>
+		<key>Headers/IZReaderUpdateDevice.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NxZIK1hY8/BDrczTmGNND0N9eP92UNykiS8qRX82/W8=
+			</data>
+		</dict>
 		<key>Headers/IZReaderUpdateState.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zmCMbQJ1mRdebSoKf6/zWPuAXUVoLZWVy+xfwMGupFw=
-			</data>
-		</dict>
-		<key>Headers/IZRefundManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			v/COTJKDcGy7kYuHLzWcY1KSgLqmX+Hg7GNG/8mKpmQ=
-			</data>
-		</dict>
-		<key>Headers/IZSignal.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			P9CxYETwVIpK9btYGUuHZTkbXPiHpXoDCEQhYmXBBZ4=
+			IhDVXgnFGk4MnD3YklCtM/mUOxuJNiqki/vOyQU4b7c=
 			</data>
 		</dict>
 		<key>Headers/IZTLV.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			e1E2KHu0gCmN8d+UcciLS4bEm81cUMBwibReCVBHWz0=
-			</data>
-		</dict>
-		<key>Headers/IZTippingType.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			RzIbdkvoJnXdmI3tmMMQSnrlBKCg1jd9ikgPv1o4oO8=
-			</data>
-		</dict>
-		<key>Headers/IZTokenManager.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			pjtl5ItbaTPgkpsVKevsV+PuhZWhhY0laTxqTatyMvw=
+			0BkLonliXtEBaKbkfDOtsDN54imndNCqxUqmyFcoSm8=
 			</data>
 		</dict>
 		<key>Headers/IZWebViewController.h</key>
@@ -1523,46 +672,11 @@
 			hJ6Kj/bO/FnudD2vqGrnO7O2Yi/kf13d65jDYre0iqk=
 			</data>
 		</dict>
-		<key>Headers/IZettleHerd.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			TlynMpcq3quCA4PwzVFgLXuDh5hi0rQdbFEzSYahM0w=
-			</data>
-		</dict>
-		<key>Headers/IZettleNetworkContext.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Y4+xC+slwLkKGnXZ39Fn/1iFORySjX6+5k7i2XB5bok=
-			</data>
-		</dict>
-		<key>Headers/IZettleOAuthToken.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jmaMW0mdMwtavrjh9h27Ht3Hckfqk76ZiY3kmGzFW6k=
-			</data>
-		</dict>
-		<key>Headers/IZettleTranslationsDataSource.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			n5UzjD4ewBo9FGKmEGpQYjzxHULvhdW4WAOCgqilspo=
-			</data>
-		</dict>
 		<key>Headers/LocalizedViewController.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			+0q6cddgo4xsEuEOllXIrlyJ9Y3e/4czn2oij+idpgU=
-			</data>
-		</dict>
-		<key>Headers/Log.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			E8GVSpcTWXwdUhUNi8Qc/oNYHUqiCHDDWMiOvySnQuo=
 			</data>
 		</dict>
 		<key>Headers/NSBundle+iZettlePayments.h</key>
@@ -1576,21 +690,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			yLC7FJW+pgnmoPSNk363UEm66TyhA2qc74dv4Dc3KxQ=
+			LXJ+OCKpuX36kbglV8vUlk2i9soi/azim+k/z2W260I=
 			</data>
 		</dict>
 		<key>Headers/NSData+DatecsCommands.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3mgBA3D7/wlMWg2bEiLhScZ/S6pAETXwawBGvREPX20=
-			</data>
-		</dict>
-		<key>Headers/NSData+Encryption.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			mmW6jWEzBgNW7knKLW0qYF9xsH8+8/eaznyBPuUJUUc=
+			JUlM27+Gl1jiENgx99NDaZZG3bGpJnuISCYhzWR0S8A=
 			</data>
 		</dict>
 		<key>Headers/NSData+IZCronePacket.h</key>
@@ -1614,116 +721,11 @@
 			FVCVK10nq6YTjjmnBCSLM80LtaqxUCqFDa1fueAoHj8=
 			</data>
 		</dict>
-		<key>Headers/NSDateFormatter+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			n0q7YT1SRPkYv14Vzuw17Gzsos/47YA9/yikvclOR/Y=
-			</data>
-		</dict>
-		<key>Headers/NSDecimalNumber+Amount.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			hCfRG2ivGnkmhodxcsocyCqTrVJKNkom37lzuucicHg=
-			</data>
-		</dict>
-		<key>Headers/NSDecimalNumber+SharedUtilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/XafsFUbdg+9YsHR1E/o/SINXsQPmRvCOb3rWW/f280=
-			</data>
-		</dict>
-		<key>Headers/NSDictionary+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			3ERQoTI3fAAamy4h0jIcTuM4kPO8uuFgx+gHD2stXs4=
-			</data>
-		</dict>
-		<key>Headers/NSError+IZErrorSwiftAccessible.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			YaA+MEtDZLsfztlRH5z/wAK/JApz/Sdv9RyEGas7pw4=
-			</data>
-		</dict>
-		<key>Headers/NSError+PaymentsSDK.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jQQyD8P08wQqq2WEQIr3VABT90pbBpX5610LXJm+oV8=
-			</data>
-		</dict>
-		<key>Headers/NSError+SwiftAccesible.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			HmCeqsvgarOwMd2zPH34ptJXIsa/4fTCzvy95NCQnrY=
-			</data>
-		</dict>
-		<key>Headers/NSError+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			H8DvAw9G8YgZAR+8h9nToHQN/IBTEo3838+k/XeUnFc=
-			</data>
-		</dict>
-		<key>Headers/NSError+iZettleRequests.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			gEaNyvJqVOizBoeRs10shyxMW0MWtHvqAvGkjGF1XVg=
-			</data>
-		</dict>
-		<key>Headers/NSMutableAttributedString+Htmlify.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			LnDzh0aJkHmCrZI56qxO0AtwBvbrPrFGzs+zIGrDSzg=
-			</data>
-		</dict>
-		<key>Headers/NSNotificationCenter+IZSignal.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			d/BPXlSFfdEVnl3fzdOf1US9RORXDFETVwf8cvGYN0I=
-			</data>
-		</dict>
 		<key>Headers/NSObject+KVOHelper.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			ckr+/mbiCqMkr34/tuuCV2UrlxAqTyf9Gw/FhDK+pZU=
-			</data>
-		</dict>
-		<key>Headers/NSString+IZSDKUtilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UyFS7yKhlcOKv+QwgHXdO/B/miOnyJ5WU9pGzqFOZZs=
-			</data>
-		</dict>
-		<key>Headers/NSString+IZUtilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Cnt7TQQHSrdKaECPFU7vlu1AgB6PYDkq5lXJ8hj1r2I=
-			</data>
-		</dict>
-		<key>Headers/NSURL+ProductionURL.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			NAPX6IKOUAOoLJWhipirroysS2KO04fx6YjbrgL2nxI=
-			</data>
-		</dict>
-		<key>Headers/NSURLSessionConfiguration+Zettle.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			2wK2Z7Iy8QzkrHmNXUyYwreqyLFFcrLz9+FvCdpZjgs=
 			</data>
 		</dict>
 		<key>Headers/OverlayNotificationView.h</key>
@@ -1740,13 +742,6 @@
 			uq9APxkuANZmI9M72CHaS/e9c2eMr/A9+CL2w4jW7YM=
 			</data>
 		</dict>
-		<key>Headers/Payment.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			teHuBxiugTFKXfpuQsV7kuyI2gwPJSJRGS7fh+byoS8=
-			</data>
-		</dict>
 		<key>Headers/PresentCardViewController.h</key>
 		<dict>
 			<key>hash2</key>
@@ -1754,74 +749,11 @@
 			v0NG2UPweKFzHJu76np9WJcZM9Nb6SAb0OpxS+4KiIM=
 			</data>
 		</dict>
-		<key>Headers/ReaderModel.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			XOoLATeGX7shMKQmktA8v8xfBdKPt2Ebm1zE5hqpp7E=
-			</data>
-		</dict>
-		<key>Headers/SessionManager+Additions.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			SU+OvvM/xrwApOWMOZAT1e7dSL9bgxnCaBnhSGpPu0E=
-			</data>
-		</dict>
-		<key>Headers/UIApplication+Utilitites.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			FrOqEcFeERiu3xcZtvIBSEO8+UOnVJavm6XygUZFtK4=
-			</data>
-		</dict>
-		<key>Headers/UIColor+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zVM/gJwL2fXcxGTHuhXDC1sP1nX9TnCw3UGTqxwvhIg=
-			</data>
-		</dict>
-		<key>Headers/UIDevice+SharedUtilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			1zRzmzENEi/7y3tDNYgLyl8du2eQ56Mxm1WZQEDrU5s=
-			</data>
-		</dict>
-		<key>Headers/UIImage+Resize.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			JBGW+8Judaycawaa7tmXOioNS917uCWIPfxoDz61Rmw=
-			</data>
-		</dict>
 		<key>Headers/UIImage+SharedGenerate.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			88wniRLA6jqT+85zXY1fUfN5Bkz2DC4sLnYnWFwyocU=
-			</data>
-		</dict>
-		<key>Headers/UILayoutGuide+IZAutoLayout.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			paSj6sdGrC5RdwteI7hLf3GHEQPmxHOyQRDDCvV2EBI=
-			</data>
-		</dict>
-		<key>Headers/UIView+IZAutoLayout.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			r8h81P3Z3ZsUZM62ScX/qZhRv7Ona0bb/qtNMPv5tLo=
-			</data>
-		</dict>
-		<key>Headers/UIView+Utilities.h</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Lh9Ucs8TScujGlPQ14mGCQzwg0PrfMti4KEQpHZgWPs=
 			</data>
 		</dict>
 		<key>Headers/UIViewController+ModalSdkFlow.h</key>
@@ -1835,28 +767,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VesERuplIzV+IflUQJJLd/nmLZ5BzwhsBf84UkqAL+A=
+			5DEZ8kQTFVjocaiRb3OylByZB28Hnb3wTFOavgwDQW0=
 			</data>
 		</dict>
 		<key>Headers/iZettlePayments-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LE+52AiEcItrWJGumsLT3/iFag9L9JmRX3wmN6G5irg=
+			0RCZUHt2vHiIv90NOMKNNx80nvCIi4rGTta8Qdn3y4k=
 			</data>
 		</dict>
 		<key>Headers/iZettlePayments.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8b5otnQjH/8u5cygCxcF3+Ur9KQ9ci3+mbEwqcvqXIU=
+			IR8KsdTIAVwM7ObrfVoLfoznxjMTkJHYBVDh5kLpYPU=
 			</data>
 		</dict>
-		<key>Issuers.plist</key>
+		<key>Headers/iZettleTransport+BLESpecification.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			X5EZ122AZZCMBnyBQlInKP/E/0kkgUVUhlvHbHWRnLQ=
+			NsHTph2iNXiNXemGI1QLvTvqmR2zKJtl9zuIS+hzQkc=
 			</data>
 		</dict>
 		<key>Loader.json</key>
@@ -1877,77 +809,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GAuAgxGmxHSkC5sdpEI1PJWxJbGrzOuONag48gzOX8k=
+			ctGqLj0UDWCoGSwB1mlmga2PUM+1x7HoKxShn5EXqkQ=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			moUWgZlPFoQwj3lKeYk2kta0uV+R7qx1Q8rChDycRIg=
+			SnPhJwl+Fb/dG0Lv9t9JnbkXgdjhvUCA8hEiyOP43eM=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T7wf6euj/hYgSxe9EzIjy7YQGRmL9H5QRTp/vvRIbM0=
+			UZh/+upUtz0IgZwxcLO7xdc7C1bneU5HBxjUpGc8mFM=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			moUWgZlPFoQwj3lKeYk2kta0uV+R7qx1Q8rChDycRIg=
+			SnPhJwl+Fb/dG0Lv9t9JnbkXgdjhvUCA8hEiyOP43eM=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2i/K9QYZiHZMy34KXEDUBVlE5qD6FVcYvJNCLHpzBS0=
+			CcJxi6fvXrh2OSTe8GX8F9flhfEm1i9OZNemMyb5b/0=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GAuAgxGmxHSkC5sdpEI1PJWxJbGrzOuONag48gzOX8k=
+			ctGqLj0UDWCoGSwB1mlmga2PUM+1x7HoKxShn5EXqkQ=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y1HYjIB+r51P/IMAUGhQQFRE7nGepWP/7QeEIhlUm5A=
+			jYv5eQR2WPaJd7AUCPWyrM5IeYQHKEN/NOFHqZ7GcGo=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aoEPSQyOkPmXU2g1BNg8V8YpPGcvVCwQTBzBvYxGdYQ=
+			3Ipxl15L/LKy72ie91zr/Dm8vCApHejS3F0P7yhqdzI=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y1HYjIB+r51P/IMAUGhQQFRE7nGepWP/7QeEIhlUm5A=
+			jYv5eQR2WPaJd7AUCPWyrM5IeYQHKEN/NOFHqZ7GcGo=
 			</data>
 		</dict>
 		<key>Modules/iZettlePayments.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sVW0PQ9Rtmw1RbeK0Sakf2pXeKAuoL34TcIBUlfFklE=
+			HxM+jAPWpEBnYAplclsEj5qYO3jsjqkpozmZy7avma0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lNpfx2iH6vauMp8CcVtr1Uy/nzfHFN5Jz4m7V52qxjM=
+			xbkacIlU0/J514gLNYCyHmuuzB/6OjHBCnf1nBZm20M=
 			</data>
 		</dict>
 		<key>PayPalOpen-Bold.otf</key>
@@ -1985,11 +917,11 @@
 			rRByi2F/dDdDKlR3/lrc29FUglJ8ayOpBxw4AIENoJE=
 			</data>
 		</dict>
-		<key>PrivateHeaders/IZKeychain.h</key>
+		<key>PrivateHeaders/IZPairedDeviceStore.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+IVthPozYah5m0JQVYdBs22A6QnCje4xTeEviC8m9Qg=
+			QZZ54tNmDUPuxFuob+3TdBmJqFId2Ja7LTAMBNHvqdg=
 			</data>
 		</dict>
 		<key>PrivateHeaders/IZSupportArticleWebViewController.h</key>
@@ -2076,13 +1008,6 @@
 			0hwcuuC0rO1g7WTFKP1FvLoNwTHfhgcBXgwAxqa4q84=
 			</data>
 		</dict>
-		<key>__README__.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0avYWE599mSkGOR5zXvdbsWW9V346QDMa+7DAm1H7JI=
-			</data>
-		</dict>
 		<key>acknowledgements.html</key>
 		<dict>
 			<key>hash2</key>
@@ -2090,39 +1015,11 @@
 			HRO7zN+iz93Y0EDKxmYulmwR9/lAuB6vVNwiYg7NbRQ=
 			</data>
 		</dict>
-		<key>beep-alert.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			VG3brgJLmLrS35Ywp8sAgmwRh++UPMi9sPhWixUBIxk=
-			</data>
-		</dict>
-		<key>beep-contactless.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			sItlBlvLlMCOdqNrEMOFQ1GMo1bfXRoPBibWfQ4s/HY=
-			</data>
-		</dict>
-		<key>beep.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			YUnZR8lewiKaSfJ0RD2TPkhVQk87Am/Lx5rjPyqJg/c=
-			</data>
-		</dict>
 		<key>empty_state_1.svg</key>
 		<dict>
 			<key>hash2</key>
 			<data>
 			lpKQrwf5RZ9OH06XJyonfclkk8vmKqKi9yd5g0PE1AU=
-			</data>
-		</dict>
-		<key>fail.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			HCJD0VKUDg3DmHZDgJNbS/CdzbqOLeBtCsEaeZijt0k=
 			</data>
 		</dict>
 		<key>firmware.bin</key>
@@ -2167,118 +1064,6 @@
 			bI/phTY5Al6avSZO+nNrg9IVtD+T4dms5KZk7Isq1Oo=
 			</data>
 		</dict>
-		<key>localized/i18n.da-DK.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			QVBC5eD5S3KqpelRN+5NhDeEpGuXkelQ9d/bfc6GhSM=
-			</data>
-		</dict>
-		<key>localized/i18n.de-DE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			7F9YML7+IespFUj8WO4eUR3Abya6mG2g5GEKv2bAnEI=
-			</data>
-		</dict>
-		<key>localized/i18n.en-GB.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			UfV79UsJ5zi/cV3RT2QdLc3kAUPKZMve1f0whp1S4UY=
-			</data>
-		</dict>
-		<key>localized/i18n.en-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			fzChcD33UIdQ2C+32TQ8AYH52+5bXxKcJROcnn3uLsA=
-			</data>
-		</dict>
-		<key>localized/i18n.es-ES.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			yMhIKhW5741pFWxznyZjMVlvOHRtM0Tb+w6uVfLRePE=
-			</data>
-		</dict>
-		<key>localized/i18n.es-MX.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Kx9QUm+Irkpl7WGfqMQEbc6efNYHBM/pne2o+3IpGfM=
-			</data>
-		</dict>
-		<key>localized/i18n.es-US.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oc3RXYelZS+dMzV6gizF87fbvTVfBQpgBUFS5501RGA=
-			</data>
-		</dict>
-		<key>localized/i18n.fi-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			LkXEHU6qBvspdrRLtgCgBRt3tze5ftvIYmoPbolpn44=
-			</data>
-		</dict>
-		<key>localized/i18n.fr-FR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MBj4TQysWwFXIY+QtGQ8XDMT4HnBbRCNEjcyIHSqK4Q=
-			</data>
-		</dict>
-		<key>localized/i18n.it-IT.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J/NBcOmS2S9R8KOvtDgt3+hpidRDTwklE6bUIFIj5ic=
-			</data>
-		</dict>
-		<key>localized/i18n.nb-NO.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			dGdD4ovxulSnAb8HPdSoV7DkE4uDxjZjsji4l6S4NZA=
-			</data>
-		</dict>
-		<key>localized/i18n.nl-NL.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			DF7sFN5/+HqXVnHOKh5OlED2IdTKMI92QQ/N8oUsKvg=
-			</data>
-		</dict>
-		<key>localized/i18n.pt-BR.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			J6lXLuxb4ILCKT6Y75TOlT3WKcF/sQ6FRn/pcADSlCU=
-			</data>
-		</dict>
-		<key>localized/i18n.sv-FI.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Ka2ew8BVxXGRzhpDX1ioMPmxSKXQpMvy0UyrFZ0XcZI=
-			</data>
-		</dict>
-		<key>localized/i18n.sv-SE.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			vtuYqjTFHyEx56z58hIbZezUCyU7RGbYkRbrR9IA4EA=
-			</data>
-		</dict>
-		<key>localized/locales.plist</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			9QVzCO/2kENC7pKVXSKAmJDvS9lvgbRzDV10nnwSAv0=
-			</data>
-		</dict>
 		<key>money_hand.svg</key>
 		<dict>
 			<key>hash2</key>
@@ -2291,34 +1076,6 @@
 			<key>hash2</key>
 			<data>
 			CP05ptw3KlEBluJCtWO2mROwdU5ZPc5CL5UINF55cls=
-			</data>
-		</dict>
-		<key>translation_verifications.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			zWx9Rh2HS/tNPRCFLXd81Rpp7Lgv5BPzcyX/HYVl+5g=
-			</data>
-		</dict>
-		<key>translations.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EUCqFCvsSDkwpluCphdvR3Mi/Ukt/1kf8QD8WOBR48I=
-			</data>
-		</dict>
-		<key>ttp_payment_done.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0YDJpaf/1R36TZcOLgfEw0BYmICL4LtgQRWzm9gRYWM=
-			</data>
-		</dict>
-		<key>ttp_payment_failed.aif</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			exSr1jRKnuboJbHqVuXEMO3GQ7a1Ifu2Zx9BL25P/Z8=
 			</data>
 		</dict>
 	</dict>

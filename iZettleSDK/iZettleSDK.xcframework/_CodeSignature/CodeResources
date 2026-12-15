@@ -14,35 +14,35 @@
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Headers/iZettleSDK-Swift.h</key>
 		<data>
-		4nvpcuuWGEOC7KCIhtnRML+OLxg=
+		jiq/riJe6FziurXpFoA5VshKPpE=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Headers/iZettleSDK.h</key>
 		<data>
-		tjIg2LIc3ZvxK8C3oxJwYaKWXsU=
+		IZW/fZVxtYlbZkrvqykHp7Vwwn8=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Headers/iZettleSDKPaymentInfo.h</key>
 		<data>
-		j6j3xiBD52BN96fDQZzY8XLzzP4=
+		gfLbC0OSQ3C1UWMkKD1noX3EAfY=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Info.plist</key>
 		<data>
-		YXhp7+5qYPFW5WNsi5Hs6Fsndm8=
+		egLzKFIsRxNrV+Xcm8qvu2Qbtrc=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		f3DSfNffzEzsgtRo1f8KXN+Y0D0=
+		Y+zMo+MOlvnOG95OUmxHxxDPORI=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		62J4yluO3YeZA4b4dk/XNY6Vzws=
+		M7EgxsPK3vm9MvdQVRdFjk+VHbg=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		Y6RuN8d7+OIP41SZfItbpgzNsSY=
+		JGpNfbAYypG6sOaScsE2aneDjgs=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		62J4yluO3YeZA4b4dk/XNY6Vzws=
+		M7EgxsPK3vm9MvdQVRdFjk+VHbg=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/iZettleSDK</key>
 		<data>
-		2+V+LfYKHxx5S3zMxxxX+ZF4C0c=
+		HXFd2OudOzVjaDfPLSuEOWn/WX8=
 		</data>
 		<key>ios-arm64/iZettleSDK.framework/strip-frameworks.sh</key>
 		<data>
@@ -70,51 +70,51 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Headers/iZettleSDK-Swift.h</key>
 		<data>
-		k/bxVhGtsJTCh22BLnwDeYTBmr0=
+		y3S1nHBBGkMNXOY4k+lKNqYM1oA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Headers/iZettleSDK.h</key>
 		<data>
-		tjIg2LIc3ZvxK8C3oxJwYaKWXsU=
+		IZW/fZVxtYlbZkrvqykHp7Vwwn8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Headers/iZettleSDKPaymentInfo.h</key>
 		<data>
-		j6j3xiBD52BN96fDQZzY8XLzzP4=
+		gfLbC0OSQ3C1UWMkKD1noX3EAfY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Info.plist</key>
 		<data>
-		epiXQWYTG0REuNN2+y1txF2M6v4=
+		6JIYLwdZ6DbvTPHupgksEgjcW24=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		AKccsqplLAr2xvlRghmge+HuDDQ=
+		Y+zMo+MOlvnOG95OUmxHxxDPORI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		13O5gHcJI04o6cKq+DCuxVchdEk=
+		WtHica+TRvbOp3m1fuEl0zNlD8s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Uf/O2cwrO4o2LP18zwg7O9jucqA=
+		ggplaY9HIFjQoGTu60QLM2OuAHI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		13O5gHcJI04o6cKq+DCuxVchdEk=
+		WtHica+TRvbOp3m1fuEl0zNlD8s=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		AKccsqplLAr2xvlRghmge+HuDDQ=
+		Y+zMo+MOlvnOG95OUmxHxxDPORI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		2nx2KJUGX5u4CRvHYmImt4hHQVE=
+		9ZlVn6sJClh1fLMVphjdaSyslyg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Ae9FaVwkMSz4bws4Ez/Hl/QMztA=
+		dGb8aOGco3fcV3IRSuM92e2pCvA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		2nx2KJUGX5u4CRvHYmImt4hHQVE=
+		9ZlVn6sJClh1fLMVphjdaSyslyg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -126,11 +126,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		tXOy4fGn3erdMYMS9oBWpNwfn3M=
+		dBw3/YJpaX0GXOLxiy/yjdmJRfQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/iZettleSDK</key>
 		<data>
-		soQLZQFqdUEROQTHdqUqgMEF/7Y=
+		FJ9Ih1blaJxc72vUOTVCxu6LKIQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/strip-frameworks.sh</key>
 		<data>
@@ -157,56 +157,56 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TZ1Y4vACb8CVCboLv185a13opHliTlTo3AOwFtJ2xi0=
+			AhXWVtMH2AU6GBUsltT6zHftUPPQUIkvavUjiX2zvHg=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Headers/iZettleSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			thoZVgBBqibDyBzVJ8FpPxv4WIpU0pvq1rIDgcAdCSw=
+			4ieFtbSGly7DGVksIPHqhSmGr17QBTMfhlVqbdI6YzI=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Headers/iZettleSDKPaymentInfo.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BiNTbQ7yW830M1B6GoWik00Y7VyQk0Ng6TDaBovU/Wc=
+			ANCzoBjXHPwjAe7udtn/fyE6O1a1376g7FCDShgcEzk=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GKsKEaZDqTLGHW0stOvWS9bYFQSQ0s4d+QkfjMLzJsU=
+			bBbE42obJxNs6PugKeiDUTHZ6CFRVGxrZmceEaEYqrw=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ubQ1q4v4LuhxKyPjeiT822Fp3Wi6u68Ezypj42H4gnE=
+			ogOs17jyijUb8pl8SaBnHNw2/XLljGRtikguV9EyCzU=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9eMyh2bgJIbgD1ZByTmVm+xF8/AQoDj8uVkIpVXO4Js=
+			mokxGwBbuF92NHLyRV0bGiPb17w4DGWtyeWbD+jfYJM=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BFP+KeYEKV32hlZlmPkH4W7fUcfHKr9e4kVxyK1lDX8=
+			t4sa4RH3K8m6z+apJG5z9un4ObzZtiD88W6qiZpouW4=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9eMyh2bgJIbgD1ZByTmVm+xF8/AQoDj8uVkIpVXO4Js=
+			mokxGwBbuF92NHLyRV0bGiPb17w4DGWtyeWbD+jfYJM=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/Modules/module.modulemap</key>
@@ -227,7 +227,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PrRSvt8Bz9zbnJBKMICPNobT5loW8iEmQ4oLj4Pror0=
+			rHy5/yQtXzuuRxdEHFHcdeZAAF1386YzYdRJ3kGomUc=
 			</data>
 		</dict>
 		<key>ios-arm64/iZettleSDK.framework/strip-frameworks.sh</key>
@@ -255,84 +255,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			P+l5d3YjRBgSpPjcKCil8DDFPqjNHdOf0snzgeVrnwc=
+			7w/mKJ8QC6UKM2q5WYGUsIDn1aETOlu0+pFoM0m7nQ0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Headers/iZettleSDK.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			thoZVgBBqibDyBzVJ8FpPxv4WIpU0pvq1rIDgcAdCSw=
+			4ieFtbSGly7DGVksIPHqhSmGr17QBTMfhlVqbdI6YzI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Headers/iZettleSDKPaymentInfo.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BiNTbQ7yW830M1B6GoWik00Y7VyQk0Ng6TDaBovU/Wc=
+			ANCzoBjXHPwjAe7udtn/fyE6O1a1376g7FCDShgcEzk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jb/Ss4hJRgBcMpdEniMKx0WyagF5bQZbPD0T2Lzzwng=
+			BoYwpDTRqDTlkHdznuZqBPRqtpUOeIZft2BfortgNiI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XNl0/T3eBWBWBdrNeMrDrwm24n1tXYgBYwFUHfoNzIQ=
+			ogOs17jyijUb8pl8SaBnHNw2/XLljGRtikguV9EyCzU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dd0Z4RpjVs2RNdxzOKikof7a7Emjvrul8z2r79gij5w=
+			VNHPCyZ052Xg0bBy10+ko7LpmFEMrj0//WgR+aHDB00=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GD9JVqBQn/uKcK/W+pnSTA7z81ee2RSFJ5IGUyLlukw=
+			DJ15feX4pYg03CnGeDMgO2Gt8l6JH+eNo71c4a9hov4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dd0Z4RpjVs2RNdxzOKikof7a7Emjvrul8z2r79gij5w=
+			VNHPCyZ052Xg0bBy10+ko7LpmFEMrj0//WgR+aHDB00=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XNl0/T3eBWBWBdrNeMrDrwm24n1tXYgBYwFUHfoNzIQ=
+			ogOs17jyijUb8pl8SaBnHNw2/XLljGRtikguV9EyCzU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OUKIC99sQFU4XFsBPDszz2iB+lcCjfyCxTQ/cyt76xs=
+			ZCOgbytQ40Hu+LIxVy8sS5Iutnv+j+vp7sILO4NxdJ0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nWHlJFS+n0zOMfodpVSj3LczWrmZnnkckv2b9zxp4C0=
+			Z1E2pQmCCHsvzZJ3hUBn9ZKAXUObPKkaONEW/u1Odvs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/iZettleSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OUKIC99sQFU4XFsBPDszz2iB+lcCjfyCxTQ/cyt76xs=
+			ZCOgbytQ40Hu+LIxVy8sS5Iutnv+j+vp7sILO4NxdJ0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/Modules/module.modulemap</key>
@@ -353,14 +353,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nknY4mweWp7yZ9LZcJQ1Ds8Wkji8C1JJtTZFsv5NA1k=
+			05euw7l8lUl1BklQ8oCMwop9rIO49rVe/5NZPRavnGg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/iZettleSDK</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KeVOiTZy4tySmlVKqmJXwaxjCTj9y82vy+fep1UCCWA=
+			GC+iFdsQB8N2kmzOcgmLtmpkwoGaKYdxOlzcOcYdniQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/iZettleSDK.framework/strip-frameworks.sh</key>
