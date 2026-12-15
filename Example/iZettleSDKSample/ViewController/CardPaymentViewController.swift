@@ -2,7 +2,6 @@
 //  CardPaymentViewController.swift
 //  iZettle SDK Sample
 //
-//  Created by Mohanna Zakizadeh on 2024-10-14.
 //  Copyright © 2024 iZettle. All rights reserved.
 //
 
