@@ -1,0 +1,7 @@
+framework module ZettleCore {
+}
+
+module ZettleCore.Swift {
+  header "ZettleCore-Swift.h"
+  requires objc
+}

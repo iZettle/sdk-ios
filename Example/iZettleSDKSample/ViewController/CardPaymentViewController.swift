@@ -8,6 +8,19 @@
 import UIKit
 import iZettleSDK
 
+private extension ProcessingStrategy {
+    static let selectableCases: [ProcessingStrategy] = [.onlineOnly, .offlineOnly, .onlinePreferred]
+    
+    var title: String {
+        switch self {
+        case .onlineOnly: return "Online"
+        case .offlineOnly: return "Offline"
+        case .onlinePreferred: return "Online Preferred"
+        @unknown default: return "Unknown"
+        }
+    }
+}
+
 class CardPaymentViewController: UIViewController {
     
     @IBOutlet weak var amountLabel: UILabel!
@@ -15,8 +28,14 @@ class CardPaymentViewController: UIViewController {
     @IBOutlet weak var tippingSettingsButton: UIButton!
     @IBOutlet weak var tippingSwitch: UISwitch!
     @IBOutlet weak var lastPaymentInfoToolBar: UIToolbar!
+    @IBOutlet weak var chargeButton: UIButton!
     
-    private var lastPaymentInfo: iZettleSDKPaymentInfo?
+    private let processingStrategyControl = UISegmentedControl(
+        items: ProcessingStrategy.selectableCases.map(\.title)
+    )
+    private var selectedProcessingStrategy: ProcessingStrategy = .onlineOnly
+    
+    private var lastPaymentInfo: iZettleSDKPaymentInfoProtocol?
     private var lastReference: String?
     private var timestamp: Date?
     private var lastError: Error?
@@ -27,6 +46,7 @@ class CardPaymentViewController: UIViewController {
         tippingSettingsButton.setTitle("", for: .normal)
         amountLabel.text = "10.0"
         stepper.value = Double(amountLabel.text ?? "0") ?? 0.0
+        setupProcessingStrategyControl()
     }
     
     
@@ -47,6 +67,10 @@ class CardPaymentViewController: UIViewController {
         present(tippingSettingsVC, animated: true)
     }
     
+    @objc private func processingStrategyChanged(_ sender: UISegmentedControl) {
+        selectedProcessingStrategy = ProcessingStrategy.selectableCases[sender.selectedSegmentIndex]
+    }
+    
     @IBAction func stepperValueChanged(_ sender: UIStepper) {
         amountLabel.text = String(format: "%.1f", sender.value)
     }
@@ -55,18 +79,33 @@ class CardPaymentViewController: UIViewController {
         lastReference = makeUniqueRefrence()
         let amount = NSDecimalNumber(string: amountLabel.text)
         
-        iZettleSDK.shared().charge(
-            amount: amount,
-            tippingConfiguration: getSelectedTippingConfiguration(),
-            reference: lastReference,
-            presentFrom: self
-        ) { [weak self] paymentInfo, error in
+        let completion: iZettleSDK.iZettleSDKChargeCompletion = { [weak self] paymentInfo, error in
             self?.lastPaymentInfo = paymentInfo
             self?.lastError = error
             self?.timestamp = Date()
             
             self?.updateLastPaymentToolbar()
             self?.showConsole()
+        }
+        
+        if #available(iOS 18.0, *) {
+            iZettleSDK.shared().charge(
+                amount: amount,
+                processingStrategy: selectedProcessingStrategy,
+                tippingConfiguration: getSelectedTippingConfiguration(),
+                reference: lastReference,
+                payPalPartnerPayeePricingTierId: nil,
+                presentFrom: self,
+                completion: completion
+            )
+        } else {
+            iZettleSDK.shared().charge(
+                amount: amount,
+                tippingConfiguration: getSelectedTippingConfiguration(),
+                reference: lastReference,
+                presentFrom: self,
+                completion: completion
+            )
         }
     }
     
@@ -139,12 +178,30 @@ class CardPaymentViewController: UIViewController {
         }
     }
     
+    private func setupProcessingStrategyControl() {
+        processingStrategyControl.translatesAutoresizingMaskIntoConstraints = false
+        processingStrategyControl.apportionsSegmentWidthsByContent = true
+        processingStrategyControl.selectedSegmentIndex = ProcessingStrategy.selectableCases.firstIndex(of: selectedProcessingStrategy) ?? 0
+        processingStrategyControl.addTarget(self, action: #selector(processingStrategyChanged(_:)), for: .valueChanged)
+        // The charge API that accepts a processing strategy requires iOS 18.
+        if #unavailable(iOS 18.0) {
+            processingStrategyControl.isEnabled = false
+        }
+        view.addSubview(processingStrategyControl)
+        
+        NSLayoutConstraint.activate([
+            processingStrategyControl.topAnchor.constraint(equalTo: chargeButton.bottomAnchor, constant: 20),
+            processingStrategyControl.leadingAnchor.constraint(equalTo: chargeButton.leadingAnchor),
+            processingStrategyControl.trailingAnchor.constraint(equalTo: chargeButton.trailingAnchor)
+        ])
+    }
+    
     private func showConsole() {
         performSegue(withIdentifier: "showConsole", sender: self)
     }
     
     private func updateLastPaymentToolbar() {
-        lastPaymentInfoToolBar.isHidden = !((lastPaymentInfo != nil) && ((lastPaymentInfo?.description) != nil))
+        lastPaymentInfoToolBar.isHidden = !((lastPaymentInfo != nil))
         
         if !(lastPaymentInfoToolBar.isHidden), let timestamp {
             let lastPaymentBarButton = lastPaymentInfoToolBar.items?.first

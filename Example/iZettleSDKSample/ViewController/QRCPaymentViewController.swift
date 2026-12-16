@@ -8,7 +8,6 @@
 import UIKit
 import iZettleSDK
 
-@available(iOS 13, *)
 class QRCPaymentViewController: UIViewController {
     
     var paymentType: IZSDKPayPalQRCAppearance?

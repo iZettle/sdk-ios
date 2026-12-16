@@ -13,6 +13,8 @@ typedef NS_ERROR_ENUM(IZSDKErrorDomain, IZSDKErrorCode) {
     IZSDKErrorCodePaymentNotFound             = -100,
     IZSDKErrorCodeReferenceTooLong            = -101,
     IZSDKErrorCodeReferenceIsNil              = -102,
+    IZSDKErrorCodeReaderNotPaired             = -201,
+    IZSDKErrorCodeReaderSoftwareOutOfDate     = -202,
     IZSDKErrorCodeOperationAlreadyInProgress  = -300,
     IZSDKErrorCodeInvalidAmount               = -400,
     IZSDKErrorCodeAmountTooLow                = -401,
@@ -22,9 +24,37 @@ typedef NS_ERROR_ENUM(IZSDKErrorDomain, IZSDKErrorCode) {
     IZSDKErrorCodeAccountNotLinked            = -405,
     IZSDKErrorCodeNoNetwork                   = -406,
     IZSDKErrorCodeUnableToPresentView         = -407,    
-    IZSDKErrorCodeGratuityInvalidAmount = -408,
-    IZSDKErrorCodeGratuityTooHigh = -409,
-    IZSDKErrorCodeGratuityTooLow = -410
+    IZSDKErrorCodeGratuityInvalidAmount       = -408,
+    IZSDKErrorCodeGratuityTooHigh             = -409,
+    IZSDKErrorCodeGratuityTooLow              = -410,
+    IZSDKErrorCodePayPalPartnerPayeePricingTierIdTooLong = -411,
+    IZSDKErrorCodeOfflineAmountLimitReached   = -500,
+    IZSDKErrorCodeOfflineAmountTooHigh        = -501,
+    IZSDKErrorCodeOfflineStorageLimitReached  = -502,
+    IZSDKErrorCodeOfflineMaxTimeExceeded      = -503,
+    IZSDKErrorCodeOfflineConfigOutOfDate      = -504,
+    IZSDKErrorCodeOfflineLimitsTooHigh        = -505,
+    IZSDKErrorCodeOfflineInvalidLimits        = -506,
+    IZSDKErrorCodeOfflineLimitsNotAvailable   = -507
+};
+
+/// Refund error domain.
+extern NSErrorDomain const IZRefundErrorDomain;
+
+/// Defines refund errors.
+typedef NS_ERROR_ENUM(IZRefundErrorDomain, IZRefundErrorCode) {
+    IZRefundErrorCodeCancelledByUser,
+    IZRefundErrorCodeNotRefundable,
+    IZRefundErrorCodeBackendError,
+    IZRefundErrorCodeRefundFailed,
+    IZRefundErrorCodeInvalidToken,
+    IZRefundErrorCodeAlreadyRefunded,
+    IZRefundErrorCodeRefundAmountExceedOriginalAmount,
+    IZRefundErrorCodeRefundOnlyFullAmountAllowed,
+    IZRefundErrorCodeRefundInsufficientFunds,
+    IZRefundErrorCodeRefundNotApprovedByAcquirer,
+    IZRefundErrorCodeRefundUnknownError,
+    IZRefundErrorCodeRefundDateExpired
 };
 
 @interface iZettleSDKPaymentInfo : NSObject
