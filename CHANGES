@@ -1,5 +1,6 @@
 5.2.2
 - Offline card payments (beta) are now available in the iOS SDK, with controlled availability for merchants. See the Manage offline card payments guide: https://developer.zettle.com/docs/payment-integrations/ios-sdk/user-guides/manage-offline-card-payments
+- Card readers now support a power saving mode, which reduces battery consumption while the reader is connected but not in use.
 - `IZSDKErrorCode` has new cases: reader and offline payment errors, and `IZSDKErrorCodePayPalPartnerPayeePricingTierIdTooLong` (-411), returned when the `payPalPartnerPayeePricingTierId` passed to a card reader payment exceeds 20 characters. Update exhaustive `switch` statements over `IZSDKErrorCode`.
 - Breaking changes since SDK 4.x: the minimum deployment target is now iOS 14.0, ZettleCore is now a separate framework that must be linked by integrating apps, previously deprecated APIs have been removed, and CocoaPods is no longer supported (use Swift Package Manager). See the SDK 5.0 migration guide: https://developer.zettle.com/docs/payment-integrations/ios-sdk/upgrading/sdk-5.0-migration-guide
 
