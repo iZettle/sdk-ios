@@ -2,7 +2,7 @@
 //  CardPaymentViewController.swift
 //  iZettle SDK Sample
 //
-//  Copyright © 2024 iZettle. All rights reserved.
+//  Copyright © 2024 PayPal Inc. All rights reserved.
 //
 
 import UIKit
