@@ -12,7 +12,7 @@ let frameworks = [
 let package = Package(
     name: "sdk-ios",
     platforms: [
-        .iOS(.v12)
+        .iOS(.v14)
     ],
     products: [
         .library(
